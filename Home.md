@@ -12,13 +12,36 @@
 [![Rust core](https://img.shields.io/badge/Rust-core-b45309?style=flat-square&logo=rust&logoColor=white)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/tree/main/crates)
 [![AGPL-3.0-only](https://img.shields.io/badge/License-AGPL--3.0--only-6d28d9?style=flat-square)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/LICENSE)
 
-**Jump to**
+**Choose your path**
 
-[![Quickstart](https://img.shields.io/badge/START-Quickstart-0891b2?style=for-the-badge&labelColor=07111f)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/wiki/Start-Here)
-[![Architecture](https://img.shields.io/badge/EXPLORE-Architecture-2563eb?style=for-the-badge&labelColor=07111f)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/wiki/Architecture)
-[![MCP tools](https://img.shields.io/badge/BUILD-MCP%20Tools-6d28d9?style=for-the-badge&labelColor=07111f)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/wiki/MCP-Tool-Reference)
-[![Source index](https://img.shields.io/badge/BROWSE-Source%20Index-4f46e5?style=for-the-badge&labelColor=07111f)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/wiki/Source-Index)
-[![Privacy and safety](https://img.shields.io/badge/TRUST-Privacy%20%26%20Safety-b45309?style=for-the-badge&labelColor=07111f)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/wiki/Privacy-and-Network-Behavior)
+<table>
+  <tbody>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://github.com/toprakahmetaydogmus/TZeroAlgorithm/wiki/Start-Here"><img alt="01 Start" src="https://img.shields.io/badge/01-START-0891b2?style=for-the-badge&labelColor=07111f"></a><br>
+        <strong>New to the project?</strong><br>
+        Install T-Zero Algorithm and connect your editor to the local MCP server.
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://github.com/toprakahmetaydogmus/TZeroAlgorithm/wiki/MCP-Tool-Reference"><img alt="02 Build" src="https://img.shields.io/badge/02-BUILD-6d28d9?style=for-the-badge&labelColor=07111f"></a><br>
+        <strong>Building an integration?</strong><br>
+        Check the source-backed MCP signatures and keep the hosted HTTP API separate.
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://github.com/toprakahmetaydogmus/TZeroAlgorithm/wiki/Codebase-Internals"><img alt="03 Understand" src="https://img.shields.io/badge/03-UNDERSTAND-2563eb?style=for-the-badge&labelColor=07111f"></a><br>
+        <strong>Exploring the implementation?</strong><br>
+        Trace Python, Rust, extension, packaging, and test references back to source.
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://github.com/toprakahmetaydogmus/TZeroAlgorithm/wiki/Privacy-and-Network-Behavior"><img alt="04 Trust" src="https://img.shields.io/badge/04-TRUST-b45309?style=for-the-badge&labelColor=07111f"></a><br>
+        <strong>Reviewing data boundaries?</strong><br>
+        Read the privacy, network, safety, and evidence notes before sending code remotely.
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 **[API Reference](https://tzero-docs.octri.dev)** ·
 **[GitHub Repository](https://github.com/toprakahmetaydogmus/TZeroAlgorithm)** ·
