@@ -6,13 +6,13 @@
 ---
 name: search_codebase_semantic
 description: >-
-  Performs 100% private local BM25 hybrid semantic code search across codebase without cloud embedding APIs.
+  Performs local BM25-based code search without requiring a cloud embedding API; connected clients may transmit results to their configured model provider.
   Activate when the user types "/search_codebase_semantic" or asks to run search_codebase_semantic.
 ---
 
 # /search_codebase_semantic — T-Zero MCP Tool
 
-Performs 100% private local BM25 hybrid semantic code search across codebase without cloud embedding APIs.
+Performs local BM25-based code search without requiring a cloud embedding API. This describes the search path only; a connected client may transmit returned context to its configured model provider.
 
 ## Execution
 Invoke the `search_codebase_semantic` MCP tool.

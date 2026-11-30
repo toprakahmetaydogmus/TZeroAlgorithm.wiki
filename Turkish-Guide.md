@@ -1,13 +1,14 @@
 > **Repository source:** [`docs/README.tr.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/README.tr.md)  
 > Snapshot of the source document; follow the repository link for the current version.
+> **Güncellik ve güvenlik notu:** Bu sayfa kaynak README'nin tarihsel bir anlık görüntüsüdür; araç sayıları, test rozetleri ve güvenlik iddiaları eskimiş veya bağımsız doğrulamadan geçmemiş olabilir. Güncel MCP kayıtları için [[MCP-Tool-Reference|MCP Araç Referansı]], veri sınırları için [[Privacy-and-Network-Behavior|Gizlilik ve Ağ Davranışı]] sayfasına bakın.
 
 ---
 
-AST analizi ve kelime tabanlı kod araması yerel çalışır. Ağ kullanan özellikleri [gizlilik belgesinde]([[Privacy-and-Network-Behavior|PRIVACY.md]]), npm `12.3.0` güvenlik duyurusunu [GitHub’da](https://github.com/advisories/GHSA-pm3r-rxg9-cj5j) inceleyebilirsiniz.
+AST analizi ve kelime tabanlı kod araması yerel çalışır. Ağ kullanan özellikleri [[Privacy-and-Network-Behavior|gizlilik belgesinde]], npm `12.3.0` güvenlik duyurusunu [GitHub’da](https://github.com/advisories/GHSA-pm3r-rxg9-cj5j) inceleyebilirsiniz.
 
 # T-Zero Algoritması - Türkçe Dokümantasyon
 
-[English]([[Project-Overview|README.md]]) | **[Türkçe]([[Turkish-Guide|README.tr.md]])** | [日本語]([[Japanese-Guide|README.ja.md]]) | [简体中文]([[Chinese-Guide|README.zh.md]]) | [Gizlilik Politikası (Privacy)]([[Privacy-and-Network-Behavior|PRIVACY.md]]) | [Google Colab Canlı Lab](https://colab.research.google.com/github/toprakahmetaydogmus/TZeroAlgorithm/blob/main/notebooks/tzero_quickstart.ipynb) | [Hugging Face Canlı Demo](https://huggingface.co/spaces/toprakke4/tzero-token-reducer) | [Tarayıcıda Doğrudan Aç (GitHub Codespaces)](https://codespaces.new/toprakahmetaydogmus/TZeroAlgorithm)
+[[Project-Overview|English]] | **[[Turkish-Guide|Türkçe]]** | [[Japanese-Guide|日本語]] | [[Chinese-Guide|简体中文]] | [[Privacy-and-Network-Behavior|Gizlilik Politikası (Privacy)]] | [Google Colab Canlı Lab](https://colab.research.google.com/github/toprakahmetaydogmus/TZeroAlgorithm/blob/main/notebooks/tzero_quickstart.ipynb) | [Hugging Face Canlı Demo](https://huggingface.co/spaces/toprakke4/tzero-token-reducer) | [Tarayıcıda Doğrudan Aç (GitHub Codespaces)](https://codespaces.new/toprakahmetaydogmus/TZeroAlgorithm)
 
 <div align="center">
 
@@ -21,12 +22,12 @@ AST analizi ve kelime tabanlı kod araması yerel çalışır. Ağ kullanan öze
 [![Yıldızlar](https://img.shields.io/github/stars/toprakahmetaydogmus/TZeroAlgorithm?style=flat-square&logo=github&color=f59e0b)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/stargazers)
 
 <!-- Rozetler 2. Kademe: Mühendislik Kalitesi, Güvenlik, Testler ve Yönetişim -->
-[![Motor](https://img.shields.io/badge/motor-Rust%20%2B%20Python%20AST-orange?style=flat-square&logo=rust&logoColor=white)](../README.md#whats-new-in-v1200-turbo-rust-hybrid-core--multi-language-tree-sitter)
+[![Motor](https://img.shields.io/badge/motor-Rust%20%2B%20Python%20AST-orange?style=flat-square&logo=rust&logoColor=white)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/README.md#whats-new-in-v1200-turbo-rust-hybrid-core--multi-language-tree-sitter)
 [![CI](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/actions/workflows/ci.yml/badge.svg)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/actions/workflows/ci.yml)
 [![TDQS](https://img.shields.io/badge/TDQS-5.0%20%2F%205.0%20(Derece%20A%2B)-8b5cf6?style=flat-square&logo=checkmarx&logoColor=white)](https://glama.ai/mcp/servers/toprakahmetaydogmus/TZeroAlgorithm/schema)
 [![CodeQL Analizi](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/actions/workflows/codeql.yml/badge.svg)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/actions/workflows/codeql.yml)
 [![Dependabot](https://img.shields.io/badge/dependabot-aktif-02569B?style=flat-square&logo=dependabot&logoColor=white)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/.github/dependabot.yml)
-[![Lisans](https://img.shields.io/badge/lisans-AGPL--3.0-64748b?style=flat-square)](../LICENSE)
+[![Lisans](https://img.shields.io/badge/lisans-AGPL--3.0-64748b?style=flat-square)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/LICENSE)
 <!-- m8ven.ai/badge/mcp/toprakahmetaydogmus/tzeroalgorithm -->
 
 <br>
@@ -62,7 +63,7 @@ T-Zero (Token Zero), yapay zeka kodlama asistanları (Cursor, Claude Desktop, An
 Yapay zeka modellerine tüm kaynak kodlar metin olarak verildiğinde, fonksiyon gövdelerindeki döngüler ve ara hesaplamalar yüzünden **bağlam penceresinin %80 ila %95'i israf edilir**. T-Zero, kodu metin olarak değil AST (Soyut Sözdizimi Ağacı) olarak okur; fonksiyon gövdelerini çıkarıp arayüzleri, tipleri ve sınıf yapılarını korur.
 
 ### Temel Özellikler:
-- **21 Kanonik / 58 Çalışma Zamanı MCP Aracı & 180 Katmanlı Anti-REA Kalkanı:** `build_project_context`, `prune_code_snippet`, `audit_code_quality`, `verify_security_guard`, `analyze_change_impact`, `orchestrate_agent_swarm` ve 12 güvenlik alanlı 180-Tier Anti-REA koruması.
+- **MCP araç kayıtları:** Kaynak kodunda 14 canonical ve 51 alternate kayıt bulunur; etkin liste sürüme ve `TZERO_MCP_TOOL_MODE` ayarına bağlıdır. Bağlı sunucunun `tools/list` yanıtını ve [[MCP-Tool-Reference]] sayfasını kullanın. Anti-REA kapsamı için [[Anti-REA-Safe-Overview]] sayfasına bakın.
 - **Smart Skeleton (Tier-2):** Üzerinde çalışılan hedef dosya %100 tam kod kalırken, çevresindeki 1. derece bağımlılıklar imza iskeleti haline getirilir.
 - **Reality-Lock Halüsinasyon Kontrolü & %0 Kaçış İspatı:** Modelin uydurduğu import ve fonksiyon çağrılarını koda yazılmadan önce statik AST üzerinde yakalar, 60 ampirik senaryo ile %0.0 halüsinasyon kaçış oranını kanıtlar ve kendi kendine onarır (`tzero --prove-zero-hallucination`).
 - **1-Tıkla Auto-Vault Sızıntı Taşıyıcı:** Koddaki gizli API anahtarlarını otomatik bulup `.env` içine taşır, `.gitignore`'a ekler ve kodu `os.environ.get(...)` ile refactor eder.
@@ -70,9 +71,9 @@ Yapay zeka modellerine tüm kaynak kodlar metin olarak verildiğinde, fonksiyon 
 - **Turbo Overdrive (Kamçılama Modu):** Kod tarama veya AST çıkarımı yavaşladığında (>150ms veya $\ge 15$ dosya) otomatik devreye girerek 32 worker thread ile paralel burst ve mikrosaniye seviyesinde bellek içi fast-path önbellek sunar.
 - **Otonom Dinamik Alt Ajan Fabrikası (Dynamic Subagent Swarm):** Karmaşık görev verildiğinde aynı anda gereken tüm alt görevleri analiz eder; gerekirse anında ad-hoc alt ajanlar sentezleyip (`AgentForge`) çok çekirdekli paralel koşturur ve PBFT konsensüsü ile birleştirir.
 - **Yerel Kod Araması:** Dış embedding API'si gerektirmez.
-- **Sıfır-Halüsinasyon Matematiksel & Ampirik İspat Raporu:** [ZERO_HALLUCINATION_PROOF.md]([[Hallucination-Guard-Report|ZERO_HALLUCINATION_PROOF.md]])
+- **Sıfır-Halüsinasyon Matematiksel & Ampirik İspat Raporu:** [[Hallucination-Guard-Report|ZERO_HALLUCINATION_PROOF.md]]
 - **Google Colab İnteraktif Lab:** [Google Colab Üzerinde Test Et](https://colab.research.google.com/github/toprakahmetaydogmus/TZeroAlgorithm/blob/main/notebooks/tzero_quickstart.ipynb)
-- **Bilimsel ve Teknik Whitepaper:** [WHITE_PAPER_TZERO_V10.md]([[Whitepaper|WHITE_PAPER_TZERO_V10.md]]) (Matematiksel ispatlar, DAG-AC sıkıştırma ve Reality-Lock analizi)
+- **Bilimsel ve Teknik Whitepaper:** [[Whitepaper|WHITE_PAPER_TZERO_V10.md]] (Matematiksel ispatlar, DAG-AC sıkıştırma ve Reality-Lock analizi)
 - **Hugging Face Canlı Demo:** [https://huggingface.co/spaces/toprakke4/tzero-token-reducer](https://huggingface.co/spaces/toprakke4/tzero-token-reducer)
 
 ### 30 Saniyede Hızlı Kurulum
@@ -197,7 +198,7 @@ T-Zero'nun hiçbir risk sermayesi fonu, ücretli aboneliği veya telemetri takib
 </div>
 
 ---
-[Ana Dokümantasyona Dön (English)]([[Project-Overview|README.md]])
+[[Project-Overview|Ana Dokümantasyona Dön (English)]]
 
 ## Lisans
 

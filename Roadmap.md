@@ -1,5 +1,6 @@
 > **Repository source:** [`docs/ROADMAP.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/ROADMAP.md)  
 > Snapshot of the source document; follow the repository link for the current version.
+> **Historical roadmap:** Entries below are plans or claims from an older source document, not a verified list of shipped or enabled functionality. Check the current source, releases, and configuration before assuming an item is available.
 
 ---
 
@@ -7,7 +8,7 @@
 
 *Engine: Siber Akademi T-Zero Context Architect*  
 *Lead Architect: Toprak Ahmet Aydoğmuş*  
-*Status: 100% PRODUCTION VERIFIED | TDQS 5.0/5.0 GRADE A ANCHOR CERTIFIED*
+*Status in the archived source: claimed production status; not independently verified for the current release.*
 
 ---
 

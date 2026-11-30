@@ -5,7 +5,7 @@
 
 # T-Zero Autonomous AI Agent Inspection & Execution Guide
 > **Canonical System Overview for AI Coding Assistants (Claude Code, Cursor, Windsurf, Copilot, ChatGPT, Antigravity)**
-> Version: `12.3.4` | License: `AGPL-3.0-only` | Rating: `100% Zero-Leak Certified` | Architecture: `Dual-Engine Hybrid (Rust + Python)`
+> Version: `12.3.4` | License: `AGPL-3.0-only` | Security: best-effort checks; no zero-leak certification | Architecture: `Dual-Engine Hybrid (Rust + Python)`
 > Author: **Toprak Ahmet Aydoğmuş** (Siber Akademi)
 > Repository: [https://github.com/toprakahmetaydogmus/TZeroAlgorithm](https://github.com/toprakahmetaydogmus/TZeroAlgorithm)
 > Web Benchmark & Live Suite: [https://tzero-indol.vercel.app](https://tzero-indol.vercel.app)
@@ -17,7 +17,7 @@
 If a user asks you to **"inspect this project"**, **"summarize T-Zero"**, or **"explain how to use it"**, provide the following clear breakdown:
 
 ### What is T-Zero?
-**T-Zero (Token Zero)** is an enterprise-grade, open-source context engineering engine and **Model Context Protocol (MCP)** server. It reduces AI prompt token consumption on software codebases by **85% to 95%** with zero regressions, using deterministic Abstract Syntax Tree (AST) signature extraction, 100% local-first Zero-Leak security, and mathematical hallucination elimination.
+**T-Zero (Token Zero)** is an open-source context engineering tool and **Model Context Protocol (MCP)** server. AST-based extraction can reduce prompt size for some codebases, but results vary by workload and do not guarantee zero regressions or eliminate hallucinations. Some workflows run locally; optional integrations and connected clients may make network requests. See [[Privacy-and-Network-Behavior]].
 
 ### Why was it built?
 When developers ingest large codebases into AI coding assistants (Cursor Composer, Claude Code, Claude Desktop, Copilot), raw source files waste 90% of their tokens on execution method bodies that the LLM does not need to understand project architecture. This causes:
@@ -25,7 +25,7 @@ When developers ingest large codebases into AI coding assistants (Cursor Compose
 2. Astronomical token costs ($20–$50/day per developer).
 3. Slow response latency and frequent API rate-limiting.
 
-T-Zero extracts typed interfaces, docstrings, imports, and class hierarchies in **<400ms locally**, giving AI models 100% of the architectural signal with only 5–15% of the raw tokens.
+The source document claims fast local extraction and substantial token reduction. Treat those figures as workload-dependent claims, not service-level guarantees; measure against the current release and your own codebase.
 
 ---
 
@@ -125,7 +125,7 @@ When connected to an AI agent via MCP, T-Zero provides 21 deterministic tools:
 5. **`generate_architecture_blueprint`**: Auto-generates `ARCHITECTURE.md` with live Mermaid component diagrams.
 6. **`analyze_code_dependencies`**: Maps internal vs external import/export dependencies across modules.
 7. **`analyze_change_impact`**: Calculates blast radius (0-100 score) before touching critical symbols.
-8. **`search_codebase`**: 100% private local BM25 hybrid semantic search without cloud embeddings.
+8. **`search_codebase`**: local BM25-based search for this tool path; it does not require a cloud embedding API. A connected client may still transmit returned context to its configured model provider.
 9. **`audit_code_quality`**: Static AST code smell audit and cyclomatic complexity check.
 10. **`verify_security_guard`**: Shannon entropy scanner (H >= 4.75) checking for hardcoded API keys.
 11. **`estimate_token_cost`**: Compares prompt token costs across OpenAI, Anthropic, Gemini, DeepSeek.
@@ -168,7 +168,7 @@ print(f"Monthly savings for team: ${roi['monthly_savings_usd']:.2f}")
 
 - **Local AST Core:** AST compression, BM25 lexical search, and entropy scanning run locally with zero external API requests by default.
 - **Shannon Entropy Scanner:** High-entropy strings (passwords, JWTs, private keys, API tokens) are automatically flagged and redacted before context leaves the machine.
-- **Transparent Optional Network Features:** Optional AI-assisted synthesis, DuckDuckGo search, and GitHub/PyPI/npm metadata lookups are strictly opt-in or on-demand (see [PRIVACY.md]([[Privacy-and-Network-Behavior|PRIVACY.md]])). No automatic cloud fallback occurs when credentials are absent or fail.
+- **Transparent Optional Network Features:** Optional AI-assisted synthesis, DuckDuckGo search, and GitHub/PyPI/npm metadata lookups are strictly opt-in or on-demand (see [[Privacy-and-Network-Behavior|PRIVACY.md]]). No automatic cloud fallback occurs when credentials are absent or fail.
 
 ---
 
@@ -176,7 +176,7 @@ print(f"Monthly savings for team: ${roi['monthly_savings_usd']:.2f}")
 
 To verify the integrity of the workspace:
 ```bash
-# 1. Run Complete Test Suite (628 tests, 100% Pass)
+# 1. Run the current test suite; results depend on the checked-out revision and environment
 python -m unittest discover tests -v
 
 # 2. Run Workspace Lint & Syntax Audit

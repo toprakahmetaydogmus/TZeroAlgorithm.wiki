@@ -1,5 +1,7 @@
 > **Repository source:** [`docs/YAPAY_ZEKA_GELISTIRME_VE_T_ZERO_ALGORITMASI.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/YAPAY_ZEKA_GELISTIRME_VE_T_ZERO_ALGORITMASI.md)  
 > Snapshot of the source document; follow the repository link for the current version.
+> **Status:** Archived vision document, not a verified inventory of shipped features. It includes author claims and proposals that may not exist in the current code. In particular, token savings, security, and feature-completeness claims are not independently validated; see [[Codebase-Internals]], [[Privacy-and-Network-Behavior]], and [[Evidence-Boundaries]].
+> **License note:** Current repository metadata declares `AGPL-3.0-only`. The original MIT/dual-license statement below conflicts with that metadata; use the repository's [LICENSE](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/LICENSE) and have maintainers resolve the discrepancy.
 
 ---
 
@@ -8,7 +10,7 @@
 
 **Yazar:** Toprak Ahmet Aydoğmuş  
 **Telif Hakkı:** (c) 2026 Toprak Ahmet Aydoğmuş. Tüm Hakları Saklıdır.  
-**Lisans:** MIT & Enterprise Open Reference Dual License  
+**Lisans:** Repository metadata declares `AGPL-3.0-only`; see the license note above.
 **Tarih:** 2026  
 **Resmi Kod Deposu:** `github.com/toprakahmetaydogmus/TZeroAlgorithm`  
 **GitHub Actions Eylemi:** `github.com/marketplace/actions/t-zero-architecture-quality-guard`  

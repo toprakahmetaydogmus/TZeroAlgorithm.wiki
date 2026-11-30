@@ -5,6 +5,7 @@
 > Generated from the canonical Python package in the T-Zero Algorithm source tree.
 
 **Scope:** CLI/MCP entry points, context reduction, language dispatch, native bridge, scanner support, and terminal-facing helpers. `tzero_armor.py` is excluded from detailed operational indexing; see [[Anti-REA-Safe-Overview]].
+**License note:** Copied module-level `License: MIT` strings are source comments, not authoritative package licensing. The repository's current metadata declares `AGPL-3.0-only`; see its [LICENSE](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/LICENSE).
 
 ## How to read this reference
 

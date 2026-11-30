@@ -5,6 +5,7 @@
 > Generated from the canonical Python package in the T-Zero Algorithm source tree.
 
 **Scope:** Analysis, quality, policy, dependency, security, graph, contract, budget, and measurement modules. Source docstrings are not independent validation of their claims.
+**License note:** Copied module-level `License: MIT` strings are source comments, not authoritative package licensing. The repository's current metadata declares `AGPL-3.0-only`; see its [LICENSE](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/LICENSE).
 
 ## How to read this reference
 

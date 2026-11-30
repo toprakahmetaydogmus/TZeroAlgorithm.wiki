@@ -23,7 +23,7 @@ Telefonunuzdan veya herhangi bir tarayıcıdan `https://antigravity.google.com` 
 
 ## Temel Komutlar ve Testler
 
-- **Tüm Testleri Çalıştırma (628 Test, 100% Pass):**
+- **Testleri Çalıştırma (sonuçlar checkout ve ortama bağlıdır):**
   ```powershell
   python -m unittest discover tests -v
   ```
@@ -34,8 +34,8 @@ Telefonunuzdan veya herhangi bir tarayıcıdan `https://antigravity.google.com` 
   tzero share
   ```
 - **Yapay Zeka ve Ajanlar İçin Proje İnceleme Rehberi:**
-  - [AI_INSPECTION.md](file:///c:/Users/topra_n3vq63d/.gemini/antigravity-ide/scratch/TZeroAlgorithm/AI_INSPECTION.md)
-  - [llms.txt](file:///c:/Users/topra_n3vq63d/.gemini/antigravity-ide/scratch/TZeroAlgorithm/llms.txt)
+  - [AI_INSPECTION.md](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/AI_INSPECTION.md)
+  - [llms.txt](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/llms.txt)
 - **Masaüstü Arayüzü (GUI):**
   ```powershell
   tzero-gui

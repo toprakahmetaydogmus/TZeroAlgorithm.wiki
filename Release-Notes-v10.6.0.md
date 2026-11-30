@@ -75,7 +75,7 @@ The official live web app at [https://huggingface.co/spaces/toprakke4/tzero-toke
 
 ## Canonical English Documentation
 - **Primary [README.md](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/README.md):** Re-architected as a 100% English reference standard matching PyTorch and LangChain.
-- **Turkish Guide [README.tr.md]([[Turkish-Guide|README.tr.md]]):** Dedicated native Turkish documentation linked via top language switcher badges.
+- **Turkish Guide [[Turkish-Guide|README.tr.md]]:** Dedicated native Turkish documentation linked via top language switcher badges.
 - **Zero Mojibake:** 100% pure ASCII across CLI reports, web UI tabs, and terminal banners.
 
 ---

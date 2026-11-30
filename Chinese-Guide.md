@@ -1,9 +1,10 @@
 > **Repository source:** [`docs/README.zh.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/README.zh.md)  
 > Snapshot of the source document; follow the repository link for the current version.
+> **版本与安全说明：** 本页保留了来源 README 的历史内容；工具数量、测试状态和安全绝对声明可能已过时或未经独立验证。请查看 [[MCP-Tool-Reference|MCP 工具参考]] 与 [[Privacy-and-Network-Behavior|隐私与网络行为]]。
 
 ---
 
-AST 分析和代码搜索在本地运行。有关联网功能，请参阅[隐私说明]([[Privacy-and-Network-Behavior|PRIVACY.md]])。有关 npm `12.3.0`，请参阅 [GitHub 安全公告](https://github.com/advisories/GHSA-pm3r-rxg9-cj5j)。
+AST 分析和代码搜索在本地运行。有关联网功能，请参阅[[Privacy-and-Network-Behavior|隐私说明]]。有关 npm `12.3.0`，请参阅 [GitHub 安全公告](https://github.com/advisories/GHSA-pm3r-rxg9-cj5j)。
 
 # T-Zero 语境架构师与 MCP 服务器 (Token 归零)
 
@@ -25,18 +26,18 @@ AST 分析和代码搜索在本地运行。有关联网功能，请参阅[隐私
 [![Stars](https://img.shields.io/github/stars/toprakahmetaydogmus/TZeroAlgorithm?style=flat-square&logo=github&color=f59e0b)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/stargazers)
 
 <!-- Badges Tier 2: Engineering Quality, Security, Tests & Governance -->
-[![Engine](https://img.shields.io/badge/engine-Rust%20%2B%20Python%20AST-orange?style=flat-square&logo=rust&logoColor=white)](../README.md#whats-new-in-v1200-turbo-rust-hybrid-core--multi-language-tree-sitter)
-[![Tests](https://img.shields.io/badge/tests-647%20passing%20(100%25)-10b981?style=flat-square&logo=githubactions&logoColor=white)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/actions/workflows/ci.yml)
+[![Engine](https://img.shields.io/badge/engine-Rust%20%2B%20Python%20AST-orange?style=flat-square&logo=rust&logoColor=white)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/README.md#whats-new-in-v1200-turbo-rust-hybrid-core--multi-language-tree-sitter)
+[![CI](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/actions/workflows/ci.yml/badge.svg)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/actions/workflows/ci.yml)
 [![TDQS](https://img.shields.io/badge/TDQS-5.0%20%2F%205.0%20(Grade%20A%2B)-8b5cf6?style=flat-square&logo=checkmarx&logoColor=white)](https://glama.ai/mcp/servers/toprakahmetaydogmus/TZeroAlgorithm/schema)
 [![CodeQL](https://img.shields.io/badge/code%20scanning-CodeQL%20passed-10b981?style=flat-square&logo=github)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/actions/workflows/codeql.yml)
 [![Dependabot](https://img.shields.io/badge/dependabot-active-02569B?style=flat-square&logo=dependabot&logoColor=white)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/.github/dependabot.yml)
-[![License](https://img.shields.io/badge/license-AGPL--3.0-64748b?style=flat-square)](../LICENSE)
+[![License](https://img.shields.io/badge/license-AGPL--3.0-64748b?style=flat-square)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/LICENSE)
 [![Product Hunt](https://img.shields.io/badge/Product%20Hunt-T--Zero%20Launch-DA552F?style=flat-square&logo=producthunt&logoColor=white)](https://www.producthunt.com/products/tzeroalgorithm?launch=tzeroalgorithm)
 [![Anti-REA](https://img.shields.io/badge/Anti--REA-180%20Tiers-10b981?style=flat-square&logo=shield&logoColor=white)](https://tzero-indol.vercel.app/anti_rea_lab.html)
 
 </div>
 
-[English]([[Project-Overview|README.md]]) | [Türkçe]([[Turkish-Guide|README.tr.md]]) | [日本語]([[Japanese-Guide|README.ja.md]]) | **简体中文**
+[[Project-Overview|English]] | [[Turkish-Guide|Türkçe]] | [[Japanese-Guide|日本語]] | **简体中文**
 
 ---
 

@@ -5,7 +5,7 @@
 
 # T-Zero GitHub Action & Pre-Commit Integration Guide
 
-Automate **100% Zero-Leak Security**, **Pre-Flight Reality-Lock (Anti-Hallucination)**, and **AST Context Pruning** in your CI/CD pipelines in seconds with **$0.00 cloud cost**.
+Use the repository's composite GitHub Action and pre-commit hooks for repeatable static checks. A successful run only means the configured checks passed; it is not a security certification, proof of zero hallucinations, or a guarantee of zero cloud cost.
 
 ---
 
@@ -38,23 +38,26 @@ jobs:
           audit-level: strict
 ```
 
+For production workflows, replace the mutable `@main` reference with a reviewed release tag or immutable commit SHA, and verify that the chosen version supports the inputs used here.
+
 ### What Happens on Every Pull Request:
-1. **Zero-Leak Security Scan:** Deterministically audits added lines against Shannon Entropy ($H \ge 4.75$) and 50+ API key signatures (OpenAI, Anthropic, Gemini, AWS, Stripe, Groq, OpenRouter, Perplexity, NPM, etc.).
-2. **Pre-Flight Reality-Lock:** Verifies that no ghost packages or hallucinated workspace symbols were introduced by AI coding tools or copy-paste.
+1. **Secret-pattern scan:** Checks configured patterns and thresholds. False negatives and false positives are possible.
+2. **Static symbol checks:** Checks selected references against the available workspace model; it cannot prove that all runtime behavior is correct.
 3. **Blast Radius Computation:** Calculates downstream caller impact (0-100 score) on modified classes and functions.
 4. **Step Summary Output:** Posts an automated status card directly to the GitHub Action run summary:
 
 | Metric | Status | Policy |
 | :--- | :---: | :---: |
-| **Zero-Leak Security** | 🛡️ PASSED | 100% Offline / Zero-Leak |
-| **Pre-Flight Reality-Lock** | 🧠 VERIFIED | Zero Hallucinated Imports |
-| **AST Context Reduction** | ⚡ UP TO -95% | Token-Zero High Fidelity |
+| **Secret-pattern scan** | CHECKED | Best-effort; not a certification |
+| **Static symbol checks** | CHECKED | Limited to configured rules and inputs |
+| **AST context reduction** | WORKLOAD-DEPENDENT | Measure on the target repository |
 
 ---
 
 ## 2. Pre-Commit Hook Integration
 
 If you use the popular `pre-commit` framework in your repository, add T-Zero to `.pre-commit-config.yaml`:
+The `v10.6.0` revision shown below is a historical example; choose a current, reviewed release tag for new installations.
 
 ```yaml
 repos:
@@ -72,7 +75,7 @@ Run installation:
 pre-commit install
 ```
 
-Now, every `git commit` will automatically pass through the T-Zero Reality-Lock and Zero-Leak shield before hitting git history.
+After installation, configured hooks run on applicable commits. Their coverage depends on the selected hook and configuration; they do not prevent every secret or defect from entering Git history.
 
 ---
 
@@ -97,4 +100,4 @@ tzero --watch
 ---
 
 > Engineered with pride by **Toprak Ahmet Aydoğmuş** (Solo Developer @ Siber Akademi).  
-> 100% Free & Open-Source forever ($0.00 Cloud Cost). If you find T-Zero helpful, please give us a ⭐ on [GitHub](https://github.com/toprakahmetaydogmus/TZeroAlgorithm)!
+> Check the current repository license, release notes, and third-party service terms before use. If you find T-Zero helpful, visit the [GitHub repository](https://github.com/toprakahmetaydogmus/TZeroAlgorithm).

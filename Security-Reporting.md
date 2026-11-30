@@ -1,67 +1,25 @@
 > **Repository source:** [`.github/SECURITY.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/.github/SECURITY.md)  
-> Snapshot of the source document; follow the repository link for the current version.
+> Snapshot of the repository policy; use the linked file for the current reporting instructions.
 
----
+# Security Reporting — T-Zero Algorithm
 
-# Security Policy — T-Zero Context Architect
+> **Important:** This page is not a security certification. No scanner or local-analysis path can guarantee that software is perfectly secure or that credentials can never leave a machine. Behavior depends on the selected feature, client, provider, and configuration. Review [[Privacy-and-Network-Behavior]] before using remote integrations.
 
-The T-Zero team and Siber Akademi take security and privacy with absolute seriousness.
-T-Zero is engineered with an uncompromising **100% Zero-Leak** architecture, ensuring that source code, AST structures, and developer credentials never leak into untrusted external networks.
+T-Zero includes local code-analysis and secret-detection paths. These controls can help identify known patterns, but scanners can miss secrets and static checks do not prove runtime safety. Optional providers, hosted demos, package services, and connected AI clients may involve network requests.
 
----
+## Supported versions
 
-## Supported Versions
+Check the current [GitHub Releases](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases) and the linked repository security policy. The version table in the source snapshot for this Wiki page is outdated, so this page does not declare which versions are currently supported.
 
-We provide security updates and patches for the following versions:
+## Security controls and limitations
 
-| Version | Supported          | Security Status |
-| ------- | ------------------ | --------------- |
-| 11.12.x | :white_check_mark: | Active (Current release) |
-| 11.11.x | :white_check_mark: | Supported       |
-| 11.10.x | :white_check_mark: | Supported       |
-| < 11.0  | :x:                | End of Life     |
+- AST parsing and some secret checks can run locally for supported workflows.
+- Secret-detection rules are best-effort checks; do not treat a clean result as proof that a repository contains no credentials.
+- Static symbol, dependency, and architecture checks cover only the inputs and rules they actually inspect. They cannot guarantee that code is free of defects or hallucinated references.
+- Network behavior varies by workflow. A local analysis path does not make optional hosted services or AI-provider requests local.
 
----
+## Reporting a vulnerability
 
-## 100% Zero-Leak Architectural Guarantees
+Do not post exploit details or credentials in a public issue. Submit vulnerability reports privately through [GitHub Security Advisories](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/security/advisories/new), following the current repository policy.
 
-T-Zero is intentionally designed to be **safe by construction**:
-
-1. **Local & Offline Execution:**
-   - 100% of AST parsing, type signature extraction, and token reduction runs on your local CPU.
-   - Zero telemetry, zero usage tracking, zero external cloud dependencies.
-2. **Built-in Shannon Entropy Secret Scrubber:**
-   - Evaluates token entropy ($H \ge 4.75$) alongside high-precision regular expressions to identify API keys, private keys, JWTs, and database passwords.
-   - Hardcoded secrets are scrubbed and replaced before context is emitted to LLM tools.
-3. **Pre-Flight Reality-Lock & Hallucination Guard:**
-   - Statically verifies all imported symbols and caller contracts against local workspace AST before code execution or write.
-4. **Architectural Boundary Enforcement:**
-   - Validates layered boundary rules (e.g. `tzero.rules.json`) to prevent circular dependencies and structural erosion in CI pipelines.
-
----
-
-## Reporting a Vulnerability
-
-If you discover a security vulnerability or credential leak vector in T-Zero:
-
-1. **Do NOT open a public GitHub issue.**
-2. Report the vulnerability privately via **GitHub Security Advisories**:
-   [https://github.com/toprakahmetaydogmus/TZeroAlgorithm/security/advisories/new](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/security/advisories/new)
-3. Alternatively, email the lead maintainer directly:
-   - **Contact:** Toprak Ahmet Aydoğmuş (Lead Developer, Siber Akademi)
-   - **Email:** `toprakahmetaydogmus0@gmail.com`
-   - **Subject:** `[SECURITY] T-Zero Vulnerability Report`
-
-### What to Include in Your Report:
-- Detailed description of the vulnerability and attack vector
-- Steps to reproduce or proof-of-concept (PoC) code
-- Affected version(s) and operating system / environment
-- Any potential impact on developer environments or credential exposure
-
-### Response Timeline:
-- **Initial Response:** Within 24 hours of receiving the report.
-- **Triage & Assessment:** Within 48 hours.
-- **Patch Release:** Security fixes are prioritized and released via patch versions within 72 hours.
-- **Public Disclosure:** Coordinated disclosure only after the patch is published and users have had reasonable time to upgrade.
-
-Thank you for helping keep T-Zero and the open-source developer ecosystem secure!
+Include the affected release and environment, a clear impact description, and minimal reproduction details. Do not include live credentials or unrelated personal data. The maintainers do not publish a guaranteed response or patch timeline on this Wiki page.

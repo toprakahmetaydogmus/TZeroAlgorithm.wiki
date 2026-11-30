@@ -1,5 +1,6 @@
 > **Repository source:** [`docs/release_notes_v10.7.0.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/release_notes_v10.7.0.md)  
 > Snapshot of the source document; follow the repository link for the current version.
+> **Historical record:** Metrics and availability statements below are claims from this release document at the time it was written, not independently verified current facts or security guarantees. Check current source, releases, and [[Evidence-Boundaries]] before relying on them.
 
 ---
 

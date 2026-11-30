@@ -1,5 +1,6 @@
 > **Repository source:** [`extensions/vscode/README.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/extensions/vscode/README.md)  
 > Snapshot of the source document; follow the repository link for the current version.
+> **Implementation check:** The command names below are taken from the checked-in [`package.json`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/extensions/vscode/package.json) and registered extension source. Declaring a command does not guarantee that its backend dependency is installed or that every feature works in every environment.
 
 ---
 
@@ -10,7 +11,7 @@
     <img src="https://raw.githubusercontent.com/toprakahmetaydogmus/TZeroAlgorithm/main/assets/siber_akademi_logo.png" width="128" height="128" alt="Siber Akademi - T-Zero Logo" style="border-radius: 20px;" /><br>
   </a>
   <b>Enterprise-Grade Codebase Context Builder, AST Signatures Analyzer &amp; Token Reducer</b><br>
-  <i>Cut LLM context window costs by up to 95% while keeping 100% of structural architectural clarity.</i>
+  <i>Prepare compact, AST-derived code context; output and token reduction vary by language and workload.</i>
 </p>
 
 <p align="center">
@@ -22,7 +23,7 @@
   <a href="https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0--only-10b981?style=for-the-badge" alt="License AGPL-3.0-only" /></a>
 </p>
 
-> 🚀 **Over 25,000+ total downloads** across PyPI, npm, Open VSX, and VS Code Marketplace! Local AST context compression for AI coding assistants. See the [privacy policy](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/PRIVACY.md) for network-enabled features.
+> Download counts change over time; use the live badges above for current registry data. Some workflows use network-enabled clients or services; review the [privacy policy](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/PRIVACY.md).
 
 <p align="center">
   <a href="https://github.com/toprakahmetaydogmus/TZeroAlgorithm">
@@ -36,9 +37,9 @@
 
 - **🚀 1-Click MCP Initialize:** Automatically configures Cursor (`.cursor/mcp.json`), Claude Desktop, Windsurf, and VS Code Copilot with zero manual setup.
 - **✂️ Focus-Aware AST Pruner:** Compress large Python, TypeScript, Rust, Go, and C++ files down to minimal interface signatures before passing to AI.
-- **🛡️ 100% Zero-Leak Security Audit:** Local static scan ensuring no secrets, credentials, or private keys enter the LLM context stream.
+- **Secret audit:** Best-effort static detection of known patterns; a clean scan does not prove that no secret can enter a model context.
 - **📊 Status Bar ROI Meter:** Displays real-time session token reduction and estimated cost savings.
-- **🧠 Reality-Lock Grounding:** Verifies AST imports and function signatures to eliminate AI code hallucinations before writing code.
+- **Static grounding checks:** Check selected AST symbols and signatures; these checks cannot eliminate all hallucinations or guarantee runtime correctness.
 
 ---
 
@@ -66,17 +67,38 @@ pip install --upgrade tzero-mcp
 
 ---
 
-## Commands
+## Commands declared by the extension package
 
-Open the Command Palette (`Ctrl+Shift+P` / `Cmd+Shift+P`):
-- `T-Zero: Initialize MCP in Workspace`: 1-Click install MCP server into Cursor & VS Code.
-- `T-Zero: Compress Current File`: Compresses active file to AST signatures (-85% tokens).
-- `T-Zero: Show AST Context Tree`: Generates compact workspace architecture skeleton.
-- `T-Zero: Run 100% Zero-Leak Security & AST Audit`: Scans for code smells and leaked credentials.
-- `T-Zero: Launch Local Developer Dashboard`: Opens interactive UI on `localhost:8421`.
-- `T-Zero: Refresh Live AST Telemetry`: Scans the workspace (`--scan --format json`) and updates the Status Bar & Activity Bar Sidebar Cockpit.
-- `T-Zero: Generate AST Architectural Passport (--explain)`: Produces structured AST symbol passports for Python & polyglot files.
-- `T-Zero: Analyze Code Health & Technical Debt (--debt)`, `T-Zero: Optimize Token Budget (--budget)`, `T-Zero: Audit Public API Contracts (--contracts)`, `T-Zero: Golden AST Baseline (--golden)`, `T-Zero: AST Mutation Test (--mutate)`, `T-Zero: Polyglot Type Bridge (--bridge)`, and `T-Zero: Semantic 3-Way Merge Healer (--merge-heal)`.
+These are the Command Palette titles declared in `extensions/vscode/package.json`; the extension registers corresponding handlers in `extensions/vscode/src/extension.js`. A handler may still require an installed CLI, supported project, or configuration.
+
+- `T-Zero: Open Command Center`
+- `T-Zero: Refresh Live AST Telemetry`
+- `T-Zero: Initialize AI Context & MCP (Cursor / Claude / Copilot)`
+- `T-Zero: Compress Active File AST to Clipboard`
+- `T-Zero: Compress Selected Code AST to Clipboard`
+- `T-Zero: Generate & View Workspace Context Tree`
+- `T-Zero: Run Zero-Leak Security Secret Audit` (best-effort scan; not a guarantee)
+- `T-Zero: Generate AST Architectural Passport (--explain)`
+- `T-Zero: Autonomous Pre-Commit & PR Review (--review)`
+- `T-Zero: Start Live AST Context Watcher (--watch)`
+- `T-Zero: System Diagnostics & Auto-Fix (--doctor)`
+- `T-Zero: Analyze Code Health & Technical Debt (--debt)`
+- `T-Zero: Optimize Token Budget & Issue Certificate (--budget)`
+- `T-Zero: Audit Public API Contracts & SemVer (--contracts)`
+- `T-Zero: Generate or Verify Golden AST Baseline (--golden)`
+- `T-Zero: Run AST Mutation Test on Active File (--mutate)`
+- `T-Zero: Transpile Polyglot Types & Schemas (--bridge)`
+- `T-Zero: Semantic 3-Way Merge Conflict Healer (--merge-heal)`
+- `T-Zero: Open Local Web Benchmark & Console`
+- `T-Zero: Copy Symbol AST Contract`
+- `T-Zero: Check Architecture & Zero-Leak Diagnostics (--check-arch)`
+- `T-Zero: Install AI Lifecycle Hooks (--hook-install all)`
+- `T-Zero: Cross-Repo Federation Impact (--federation impact)`
+- `T-Zero: Copy Immutable AST Grounding Contract (--grounding-contract)`
+- `T-Zero: Pack Repository Context to Token Budget (--pack)`
+- `T-Zero: Apply Anti-REA 180-Tier Armor (--armor)`
+- `T-Zero: Audit AI Decompilation Resistance (--audit-rea)`
+- `T-Zero: ⭐ Star on GitHub (45/100 Goal)`
 
 ---
 

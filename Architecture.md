@@ -1,5 +1,6 @@
 > **Repository source:** [`docs/ARCHITECTURE.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/ARCHITECTURE.md)  
 > Snapshot of the source document; follow the repository link for the current version.
+> **Historical generated report:** File counts, component names, diagrams, and rules below reflect the source document's snapshot and are not a verified current architecture inventory. Use [[Codebase-Internals]] and the linked source for the current implementation.
 
 ---
 
@@ -37,6 +38,6 @@ flowchart TD
 | **Services** | `tzero_features.py` | Managed layer for services logic |
 
 ## 4. Invariant Rules & Security Gate
-- **100% Zero-Leak:** Zero secrets committed to VCS.
+- **Secret handling:** Do not commit credentials; static checks are best-effort and cannot prove that none are present.
 - **AST Fidelity:** All public functions maintain docstrings and typed contracts.
 - **Verification Command:** `python -m unittest discover -s tests -p "test_*.py"`

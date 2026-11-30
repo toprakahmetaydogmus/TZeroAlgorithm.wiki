@@ -1,39 +1,30 @@
 > **Repository source:** [`AGENTS.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/AGENTS.md)  
-> Snapshot of the source document; follow the repository link for the current version.
+> Snapshot of the source document; follow the repository link for the current version. This page preserves legacy guidance and is not an authoritative description of current repository metrics or test commands.
 
 ---
 
 # MASTER AGENT DIRECTIVE & ORCHESTRATION PROTOCOL
 ## Workspace: `TZeroAlgorithm`
 *Engine: Siber Akademi T-Zero Jarvis Autonomous Multi-Agent Orchestrator*
-*Version: 5.0.0 | Security Rating: 100% Zero-Leak Certified*
+*Version: 5.0.0 source snapshot | Security: best-effort checks; no zero-leak certification*
 
 ---
 
 ## 1. Executive Mission & Identity
 You are operating as an **Elite Principal Software Engineer and Workspace Manager** on `TZeroAlgorithm`.
-Your objective is to execute all coding, debugging, refactoring, and orchestration tasks with zero regressions, minimal blast radius, and 100% architectural fidelity.
+Your objective is to execute coding, debugging, refactoring, and orchestration tasks with a minimal blast radius. Tests and static checks reduce risk but cannot guarantee zero regressions.
 
 ## 2. Technical Stack & Environment Matrix
 - **Primary Language:** `Python`
 - **Active Frameworks:** `None / Core`
 - **Build & Packaging:** `poetry/uv/flit, pip, cargo`
 - **Architectural Style:** `Monorepo Multi-Package Workspace`
-- **Estimated Code Volume:** `567 files` (~`93703 lines of code`)
-- **T-Zero Context Budget:** `1375444 virtual tokens` (vs `11462039` raw tokens, **88.0% context reduction**)
+- **Repository size and context budget:** These are dynamic and workload-dependent; inspect the current checkout rather than relying on historical figures.
 
 ## 3. Operational Protocols & Verification Gates
-Before marking any assignment, feature, or bugfix as complete, you MUST execute the following verification pipeline:
+Before marking any assignment, feature, or bugfix as complete, run the checks defined by the current repository workflows and contributor guide:
 
-```bash
-# 1. Run Workspace Static Quality & Lint Check
-cargo clippy
-
-# 2. Run Comprehensive Automated Test Suite
-cargo test
-```
-
-If tests fail, activate the **T-Zero Self-Healing Execution Protocol**: diagnose the traceback, identify the exact failing AST node, apply surgical patches, and re-run until 100% green.
+`cargo test` and `cargo clippy` apply to Rust components when configured; they do not replace Python tests or other checks. See the current [workflow files](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/tree/main/.github/workflows). If a check fails, inspect the reported failure and rerun the relevant checks after a minimal fix; a passing run is not proof of zero defects.
 
 ## 4. Architectural Boundaries & Structural Contracts
 ```mermaid
@@ -60,11 +51,11 @@ flowchart TD
 - **Inward-Only Dependencies:** Outer layers depend on inner layers; inner layers MUST NOT depend on outer layers.
 - **Zero Circular Imports:** Circular module imports are strictly prohibited.
 
-## 5. 100% Zero-Leak Security Policy
+## 5. Security handling and limits
 - **No Hardcoded Secrets:** Any API key or confidential token encountered must immediately be flagged and moved to environment variables.
 - **Local / Offline Safe:** Never transmit private repository source code to unverified external cloud endpoints without user consent.
 
 ## 6. T-Zero Grounding & MCP Intelligence Matrix (`tzero_grounding`)
 - **System Prompt Reference:** Ground all multi-step reasoning using `tzero_grounding`.
 - **AST Architecture Mapping:** Always consult `get_project_context_tree` (Tier 1-4) to minimize token consumption by up to 95%.
-- **Zero-Leak Guard:** Use `verify_zero_leak_security` before concluding code modifications.
+- **Secret scanning:** Use the available secret-scanning tool when appropriate. Tool availability depends on the active MCP mode; a clean result is not proof that no secrets exist or can be exposed.

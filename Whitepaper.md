@@ -1,14 +1,18 @@
 > **Repository source:** [`docs/WHITE_PAPER_TZERO_V10.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/WHITE_PAPER_TZERO_V10.md)  
 > Snapshot of the source document; follow the repository link for the current version.
 
+> **Status and evidence:** This is a historical, project-authored technical note, not an independently validated specification or security certification. Benchmark figures, performance guarantees, deployment availability, and claims about zero leakage or zero hallucinations may not match the current implementation. Confirm behavior against the linked source, tests, and [[Evidence-Boundaries]].
+>
+> **License note:** Current repository metadata declares `AGPL-3.0-only`; the original MIT statement in this whitepaper conflicts with that metadata. See the repository's [LICENSE](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/LICENSE) and [pyproject.toml](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/pyproject.toml). This archived page is not a license grant.
+
 ---
 
-# T-ZERO (TOKEN ZERO): DETERMINISTIC AST CONTEXT ENGINEERING & ZERO-LEAK SECURITY MATRIX
+# T-ZERO (TOKEN ZERO): AST CONTEXT ENGINEERING — HISTORICAL WHITEPAPER
 ### Technical Whitepaper & Architectural Specification — Version 10.7
 **Author:** Toprak Ahmet Aydoğmuş (Siber Akademi)  
 **Affiliation:** Siber Akademi Open-Source AI Research Lab  
-**Contact:** `toprakahmetaydogmus0@gmail.com` | [GitHub](https://github.com/toprakahmetaydogmus/TZeroAlgorithm) | [LinkedIn](https://linkedin.com/in/toprak-ahmet-aydo%C4%9Fmu%C5%9F-60462534b/)  
-**License:** MIT Open-Source | 100% Free ($0.00 Forever, Zero External API Billing)
+**Contact:** [GitHub repository](https://github.com/toprakahmetaydogmus/TZeroAlgorithm) and [Security Reporting](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/security/advisories/new)<br>
+**License:** See the note above and the repository's current `LICENSE`; pricing and third-party service costs depend on the selected workflow.
 
 ---
 
@@ -22,11 +26,11 @@ Frontier Large Language Models (LLMs)—including Anthropic Claude 3.7 Sonnet, O
 3. **The Hallucination Cascade:** When an AI coding agent lacks a deterministic symbolic representation of surrounding module interfaces, it speculatively predicts method names, argument positions, and import paths based on general pre-training probability distributions rather than the physical reality of the workspace AST.
 
 ### 1.2 The T-Zero Algorithmic Paradigm
-**T-Zero (Token Zero)** solves this fundamental limitation through **Deterministic Topological AST Skeletonization**:
+**T-Zero (Token Zero)** is designed to address this limitation through AST-based context extraction:
 - Instead of naive file concatenation (e.g., Repomix) or lossy heuristic text chunking (standard RAG), T-Zero extracts **formal interface contracts** across 15+ programming languages.
 - Compresses code context by **up to 95.0%** in less than **1.0 millisecond** on local CPU hardware.
-- Enforces an immutable **Reality-Lock Static Verification Gate** that mathematically proves zero hallucinated symbols can cross the code generation boundary.
-- Operates under a strict **100% Zero-Leak Security Model**, ensuring private proprietary source code and confidential credentials never leak to external networks.
+- Includes static symbol checks intended to catch some unsupported references; these checks do not prove that hallucinations or runtime errors are impossible.
+- Offers local analysis paths, but this does not guarantee that data never leaves the machine. Optional integrations and connected clients may make network requests; see [[Privacy-and-Network-Behavior]].
 
 ```mermaid
 flowchart LR
@@ -46,7 +50,7 @@ flowchart LR
     subgraph Pruned ["3. Compressed Topological Context"]
         S1["Clean AST Interface Signatures"]
         S2["Dataclass / Pydantic Schemas"]
-        S3["100% Valid Workspace Symbol Graph"]
+        S3["Workspace symbol graph (scope-limited)"]
     end
 
     subgraph LLM ["4. Frontier Coding Agents"]
@@ -56,7 +60,7 @@ flowchart LR
     Raw --> TZero
     TZero --> Pruned
     Pruned --> LLM
-    LLM -.->|"Zero Hallucinations (-95% Tokens)"| Agent
+    LLM -.->|"Context reduction varies; no zero-hallucination guarantee"| Agent
 ```
 
 ---
@@ -106,11 +110,13 @@ $$\Phi(\Delta \mathcal{C}) = \begin{cases}
 \text{BLOCKED}(s^*) & \text{if } \exists s^* \in \mathcal{R}(\Delta \mathcal{C}) \text{ such that } s^* \notin \mathcal{S} \cup \mathcal{S}_{\text{stdlib}}
 \end{cases}$$
 
-**Guarantee:** If $\Phi(\Delta \mathcal{C}) = \text{APPROVED}$, the probability of a runtime `ImportError`, `AttributeError`, or `NoSuchMethodError` caused by hallucinated AI dependencies is identically **0.0%**.
+**Scope:** This describes an intended static name-existence check, not a guarantee. A passing result cannot prove runtime imports, API compatibility, test outcomes, or eliminate all hallucinated references.
 
 ---
 
-### 2.3 Theorem 3: 100% Zero-Leak Shannon Entropy Security Model
+### 2.3 Secret-detection model described by this historical source
+
+The rules below describe the source document's proposed detection approach. They are not a guarantee that every credential will be detected or redacted, and the behavior of any automation must be verified in the current code before use.
 
 To prevent secret leakage without reliance on cloud DLP APIs, T-Zero combines deterministic regex signatures $\mathcal{R}_{\text{sec}}$ with localized **Shannon Entropy Verification** $H(X)$:
 
@@ -230,12 +236,12 @@ flowchart TD
 
 ## 5. Universal Distribution & Deployment Matrix
 
-T-Zero is distributed natively across all tier-1 operating systems and package management channels:
+The source document listed the following distribution channels at the time it was written. Availability, package names, download counts, and support status must be checked at the linked release/package pages before relying on them:
 
 - **Microsoft Windows:** Official WinGet manifest (`winget install SiberAkademi.TZero`) & Scoop bucket (`scoop install tzero`).
 - **macOS & Linux:** Official Homebrew tap (`brew tap toprakahmetaydogmus/tzero && brew install tzero`).
 - **IDE Extensions:** VS Code Marketplace & Open VSX Registry (`siber-akademi.tzero-vscode`).
-- **Python Ecosystem:** Official PyPI package (`pip install tzero-mcp`) with 17,387+ downloads.
+- **Python Ecosystem:** PyPI package availability and current installation instructions should be checked on the package page.
 - **CI/CD Integration:** Turnkey GitHub Action (`uses: toprakahmetaydogmus/TZeroAlgorithm@main`) and pre-commit hook (`tzero-guard`).
 
 ---
@@ -245,4 +251,4 @@ T-Zero is distributed natively across all tier-1 operating systems and package m
 T-Zero establishes a new milestone in context engineering for artificial intelligence: **maximum semantic density at minimum token cost with mathematical correctness guarantees**. By shifting from brute-force token ingestion to deterministic AST topological synthesis, T-Zero transforms AI-assisted software engineering from an unpredictable, expensive experiment into a cost-effective, deterministic discipline.
 
 ---
-*Copyright &copy; 2026 Siber Akademi. Authored by Toprak Ahmet Aydoğmuş. All rights reserved under the MIT License.*
+*Copyright and licensing are governed by the repository's current LICENSE and NOTICE files; this archived text does not override them.*

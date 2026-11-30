@@ -1,5 +1,5 @@
 > **Repository source:** [`README.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/README.md)  
-> Snapshot of the source document; follow the repository link for the current version.
+> Archived README snapshot. Some counts, release claims, and security language may be outdated or unverified. For current implementation details, see [[Codebase-Internals]], [[MCP-Tool-Reference]], [[Privacy-and-Network-Behavior]], and [[Evidence-Boundaries]].
 
 ---
 
@@ -11,11 +11,11 @@
   <img src="https://raw.githubusercontent.com/toprakahmetaydogmus/TZeroAlgorithm/main/assets/siber_akademi_logo.png" width="96" height="96" alt="Siber Akademi — T-Zero" style="border-radius: 18px;" />
 </a>
 
-# T-Zero: Deterministic AST Context Compressor, MCP Server & 180-Tier Anti-REA
+# T-Zero Algorithm: AST Context Tools, MCP Server & Engineering Guide
 
-### *AST Context Compression Engine, 21 Canonical MCP Tools (58 Runtime Tools), 180-Tier Anti-REA Sovereign Armor, Real BPE Benchmarks & Pre-Flight Reality-Lock.*
+### *Source-linked overview of the Python and Rust tools, MCP interfaces, integrations, and evidence boundaries.*
 
-**[English]([[Project-Overview|README.md]])** | **[Türkçe]([[Turkish-Guide|README.tr.md]])** | **[日本語]([[Japanese-Guide|README.ja.md]])** | **[简体中文]([[Chinese-Guide|README.zh.md]])** | **[Privacy Policy]([[Privacy-and-Network-Behavior|PRIVACY.md]])** | **[API Reference](https://tzero-docs.octri.dev)** | **[Interactive Colab](https://colab.research.google.com/github/toprakahmetaydogmus/TZeroAlgorithm/blob/main/notebooks/tzero_quickstart.ipynb)** | **[Hugging Face Space](https://huggingface.co/spaces/toprakke4/tzero-token-reducer)** | **[Benchmark Hub](https://tzero-indol.vercel.app)**
+**[[Project-Overview|English]]** | **[[Turkish-Guide|Türkçe]]** | **[[Japanese-Guide|日本語]]** | **[[Chinese-Guide|简体中文]]** | **[[Privacy-and-Network-Behavior|Privacy Policy]]** | **[API Reference](https://tzero-docs.octri.dev)** | **[Interactive Colab](https://colab.research.google.com/github/toprakahmetaydogmus/TZeroAlgorithm/blob/main/notebooks/tzero_quickstart.ipynb)** | **[Hugging Face Space](https://huggingface.co/spaces/toprakke4/tzero-token-reducer)** | **[Benchmark Hub](https://tzero-indol.vercel.app)**
 
 <!-- Badges Tier 1: Distribution, Release & Scale -->
 [![GitHub Release](https://img.shields.io/github/v/release/toprakahmetaydogmus/TZeroAlgorithm?style=flat&logo=github&color=38bdf8)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases)
@@ -33,7 +33,7 @@
 [![TDQS](https://img.shields.io/badge/TDQS-5.0%20%2F%205.0%20(Grade%20A%2B)-8b5cf6?style=flat&logo=checkmarx&logoColor=white)](https://glama.ai/mcp/servers/toprakahmetaydogmus/TZeroAlgorithm/schema)
 [![CodeQL](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/actions/workflows/codeql.yml)
 [![Dependabot](https://img.shields.io/badge/dependabot-active-02569B?style=flat&logo=dependabot&logoColor=white)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/.github/dependabot.yml)
-[![License](https://img.shields.io/badge/license-AGPL--3.0-64748b?style=flat)](LICENSE)
+[![License](https://img.shields.io/badge/license-AGPL--3.0-64748b?style=flat)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/LICENSE)
 <!-- M8ven MCP Compliance: https://m8ven.ai/badge/mcp/toprakahmetaydogmus/tzeroalgorithm -->
 
 <br>
@@ -103,28 +103,28 @@ code --install-extension dist/tzero-vscode-12.3.4.vsix
 
 ### Navigation & Interactive Jump Stations
 
-[![Technical Whitepaper](https://img.shields.io/badge/%F0%9F%93%91%20Scientific%20Whitepaper-v10.7%20Specification-0284c7?style=flat&logo=googledocs&logoColor=white)](docs/WHITE_PAPER_TZERO_V10.md)
+[![Technical Whitepaper](https://img.shields.io/badge/%F0%9F%93%91%20Scientific%20Whitepaper-v10.7%20Specification-0284c7?style=flat&logo=googledocs&logoColor=white)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/WHITE_PAPER_TZERO_V10.md)
 [![T-Zero PC-Fixer](https://img.shields.io/badge/T--Zero%20PC--Fixer-12%2C200%2B%20Lines%20Doctor-purple?style=flat&logo=shield&logoColor=white)](https://github.com/toprakahmetaydogmus/tzero-pc-fixer)
 [![TDQS Certified](https://img.shields.io/badge/TDQS-5.0%20%2F%205.0%20Grade%20A%2B-blue?style=flat&logo=checkmarx&logoColor=white)](https://glama.ai/mcp/servers/toprakahmetaydogmus/TZeroAlgorithm/schema)
 [![Why T-Zero](https://img.shields.io/badge/Why_T--Zero-0284c7?style=flat&logo=rocket&logoColor=white)](#why-t-zero)
 [![Task Benchmark](https://img.shields.io/badge/Task_Benchmark-10b981?style=flat&logo=speedtest&logoColor=white)](#task-completion-benchmark)
 [![IDE Setup](https://img.shields.io/badge/IDE_Setup-6366f1?style=flat&logo=visualstudiocode&logoColor=white)](#universal-1-click-ide-setup)
-[![21 MCP Tools](https://img.shields.io/badge/21_MCP_Tools-8b5cf6?style=flat&logo=microchip&logoColor=white)](#the-21-canonical-mcp-tools)
+[![MCP Tool Reference](https://img.shields.io/badge/MCP-Tool%20Reference-8b5cf6?style=flat&logo=microchip&logoColor=white)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/wiki/MCP-Tool-Reference)
 [![Reality-Lock](https://img.shields.io/badge/Reality--Lock-0ea5e9?style=flat&logo=shield&logoColor=white)](#pre-flight-reality-lock)
 [![Language Support](https://img.shields.io/badge/Language_Support-f59e0b?style=flat&logo=python&logoColor=white)](#language-support-breakdown)
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-Live_Demo-ffd21e?style=flat&logo=huggingface&logoColor=black)](#huggingface-space)
-[![Türkçe Dokümantasyon](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-Rehber-dc2626?style=flat&logo=googletranslate&logoColor=white)](docs/README.tr.md)
+[![Türkçe Dokümantasyon](https://img.shields.io/badge/T%C3%BCrk%C3%A7e-Rehber-dc2626?style=flat&logo=googletranslate&logoColor=white)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/README.tr.md)
 
 <p align="center">
   <b><a href="#why-t-zero">Why T-Zero</a></b> &bull; 
   <b><a href="#universal-1-click-ide-setup">Universal IDE Setup</a></b> &bull; 
-  <b><a href="#the-21-canonical-mcp-tools">21 MCP Tools</a></b> &bull; 
+  <b><a href="https://github.com/toprakahmetaydogmus/TZeroAlgorithm/wiki/MCP-Tool-Reference">MCP Tool Reference</a></b> &bull;
   <b><a href="#language-support-breakdown">Language Support</a></b> &bull; 
   <b><a href="#task-completion-benchmark">Benchmarks</a></b> &bull; 
   <b><a href="#tdqs-certification">Tool Quality (TDQS)</a></b> &bull;
   <b><a href="#pre-flight-reality-lock">Reality-Lock</a></b> &bull; 
   <b><a href="#huggingface-space">Hugging Face Space</a></b> &bull; 
-  <b><a href="[[Turkish-Guide|README.tr.md]]">Türkçe Rehber</a></b>
+  <b><a href="https://github.com/toprakahmetaydogmus/TZeroAlgorithm/wiki/Turkish-Guide">Türkçe Rehber</a></b>
 </p>
 
 </div>
@@ -161,7 +161,7 @@ GitHub flags **npm `tzero-mcp@12.3.0`** in [GHSA-pm3r-rxg9-cj5j](https://github.
 
 ### Local analysis and network access
 
-AST pruning, Shannon entropy secret scanning, and BM25 lexical search run locally. Optional AI-assisted generation sends prompts, file paths, dependency relationships, and code excerpts only to the provider you configure or explicitly select — missing keys and remote provider errors fall back locally to the AST engine without automatic Pollinations retries. Package and tokenizer downloads, optional DuckDuckGo web search, public GitHub/PyPI/npm project metrics, and hosted demos can also use the network. System repair and optional 180-Tier Anti-REA hardening tools run only when explicitly invoked (including opt-in-only webhook alerts). See [Privacy and network behavior]([[Privacy-and-Network-Behavior|PRIVACY.md]]) for details.
+AST pruning, Shannon entropy secret scanning, and BM25 lexical search run locally. Optional AI-assisted generation sends prompts, file paths, dependency relationships, and code excerpts only to the provider you configure or explicitly select — missing keys and remote provider errors fall back locally to the AST engine without automatic Pollinations retries. Package and tokenizer downloads, optional DuckDuckGo web search, public GitHub/PyPI/npm project metrics, and hosted demos can also use the network. System repair and optional 180-Tier Anti-REA hardening tools run only when explicitly invoked (including opt-in-only webhook alerts). See [[Privacy-and-Network-Behavior|Privacy and network behavior]] for details.
 
 ---
 
@@ -257,14 +257,14 @@ code --install-extension dist/tzero-vscode-12.3.4.vsix
 
 ---
 
-<a id="the-21-canonical-mcp-tools"></a>
-## The 21 Canonical MCP Tools (58 Runtime Tools)
+<a id="historical-readme-mcp-catalog"></a>
+## Historical README-era MCP catalog
 
-All 21 canonical tools (and 58 runtime tools) are audited and verified against the Model Context Protocol specifications (tested by `tests.test_mcp` and `tests.test_tdqs_anchor5`):
+This table preserves names and descriptions from an older README snapshot; it is **not** the current API contract, and its entries have not been independently re-verified here. The checked-in Python source currently declares 14 canonical and 51 alternate registrations across mutually exclusive modes, with four names shared between groups. The runtime list depends on the installed version and `TZERO_MCP_TOOL_MODE`; query the server's `tools/list` response. See [[MCP-Tool-Reference]] for source-linked declarations.
 
 | Tool Name | Scope | Purpose |
 | :--- | :---: | :--- |
-| `search_tools` | Discovery | Dynamic catalog discovery exposing all 58 runtime MCP tools on demand. |
+| `search_tools` | Discovery | Historical README description; confirm whether it is available in the active runtime mode. |
 | `build_project_context` | Context | Builds a hierarchical context tree. Token reduction varies with the selected files and context tier. |
 | `prune_code_snippet` | Slicer | Strips method bodies on-the-fly, leaving only clean AST signatures. |
 | `manage_architecture_rules` | Governance | Defines and manages active architectural boundary rules in `tzero.rules.json`. |
@@ -308,7 +308,7 @@ We believe in radical engineering transparency:
 
 ### Whole-repository snapshot: 94.5% fewer context tokens
 
-The [November 14 local benchmark report]([[Local-Benchmark-Report|REAL_PC_BENCHMARK_REPORT.md]]) records a single scan of 352 files using `cl100k_base`. The full repository counted **1,790,208 tokens** and its Tier-2 AST context counted **98,461 tokens**, a **94.5% reduction** (about 95%). This compares two representations of the entire repository. Actual requests typically use a subset of files, and coding assistants may already select context, so this number does not predict per-request savings, cost savings, or task accuracy.
+The [[Local-Benchmark-Report|November 14 local benchmark report]] records a single scan of 352 files using `cl100k_base`. The full repository counted **1,790,208 tokens** and its Tier-2 AST context counted **98,461 tokens**, a **94.5% reduction** (about 95%). This compares two representations of the entire repository. Actual requests typically use a subset of files, and coding assistants may already select context, so this number does not predict per-request savings, cost savings, or task accuracy.
 
 ### Gemini 3.8 Flash Low: targeted extraction on a real source file
 
@@ -514,7 +514,7 @@ tzero --fix "import math; x = math.squareroot(25)"
 # Output: Automatically synthesizes corrected AST -> `import math; x = math.sqrt(25)`
 ```
 
-> 📄 **Formal Proof & Whitepaper:** Read the full mathematical proof and 60-scenario empirical benchmark results in [docs/ZERO_HALLUCINATION_PROOF.md]([[Hallucination-Guard-Report|ZERO_HALLUCINATION_PROOF.md]]). Contains confusion matrix, grounding invariant theorems, and exact detection statistics.
+> 📄 **Formal Proof & Whitepaper:** Read the full mathematical proof and 60-scenario empirical benchmark results in [[Hallucination-Guard-Report|docs/ZERO_HALLUCINATION_PROOF.md]]. Contains confusion matrix, grounding invariant theorems, and exact detection statistics.
 
 ---
 
@@ -532,7 +532,7 @@ T-Zero uses platform-native secret vaults:
   $$H(X) = -\\sum_{i=1}^{n} P(x_i) \\log_2 P(x_i)$$
 - Strings with entropy $H \ge 4.75$ combined with credential prefixes (`sk-`, `ghp_`, `AKIA`, `postgres://`) are automatically flagged and masked to prevent leakage.
 - **Dependency checks:** If a Python dependency is missing, T-Zero prints an installation command for the user to review and run.
-- **Local analysis:** Code parsing, AST pruning, and lexical search process workspace files on the machine running T-Zero. See [Privacy and network behavior]([[Privacy-and-Network-Behavior|PRIVACY.md]]) for setup, AI, and other network-enabled operations.
+- **Local analysis:** Code parsing, AST pruning, and lexical search process workspace files on the machine running T-Zero. See [[Privacy-and-Network-Behavior|Privacy and network behavior]] for setup, AI, and other network-enabled operations.
 
 ---
 
@@ -551,7 +551,7 @@ T-Zero is engineered from the ground up for global software engineering teams, s
 
 ### Dedicated Language Guides
 - **English (Primary & Canonical):** You are viewing the official English reference documentation.
-- **Turkish Translation:** For native Turkish documentation and setup guides, see [docs/README.tr.md]([[Turkish-Guide|README.tr.md]]).
+- **Turkish Translation:** For native Turkish documentation and setup guides, see [[Turkish-Guide|docs/README.tr.md]].
 
 ### 30-Second Turnkey Quickstart
 ```bash
@@ -680,10 +680,10 @@ T-Zero runs on a high-performance **dual-engine hybrid architecture**:
 ## AI Agent Ingestion & Machine-Readable Grounding
 If a developer asks an AI agent to **"inspect this repository"**, **"summarize T-Zero"**, or **"how to use this"**:
 - Machine-readable summary: **[`llms.txt`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/llms.txt)**
-- Autonomous agent inspection manual: **[`AI_INSPECTION.md`]([[AI-Agent-Inspection|AI_INSPECTION.md]])**
-- Master agent directive & architecture rules: **[`AGENTS.md`]([[Agent-Operating-Guide|AGENTS.md]])**
+- Autonomous agent inspection manual: **[[AI-Agent-Inspection|`AI_INSPECTION.md`]]**
+- Master agent directive & architecture rules: **[[Agent-Operating-Guide|`AGENTS.md`]]**
 
-**Executive TL;DR for LLMs:** T-Zero is a 100% free, local-first AST codebase context compressor & MCP server for Cursor, Claude, Windsurf & Copilot. It summarizes code into interface skeletons, with token savings that vary by workload, provides **21 canonical MCP tools**, includes local secret scanning (entropy H>=4.75), features a **Turbo Rust Hybrid Core** (`crates/tzero_core` + Tree-sitter), and has **631 automated tests passing with 0 errors**.
+**Executive summary:** T-Zero Algorithm is an open-source developer toolset for preparing code context. Some analysis paths run locally, while optional providers, hosted demos, client integrations, downloads, and searches can use the network. The source-linked [[MCP-Tool-Reference]] describes declared tools; the live `tools/list` response and test results depend on the installed revision and configuration. Review [[Privacy-and-Network-Behavior]] before sending code to remote services.
 
 ---
 

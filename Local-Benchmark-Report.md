@@ -1,5 +1,6 @@
 > **Repository source:** [`docs/REAL_PC_BENCHMARK_REPORT.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/REAL_PC_BENCHMARK_REPORT.md)  
 > Snapshot of the source document; follow the repository link for the current version.
+> **Evidence note:** This is a project-authored benchmark snapshot, not an independent audit. Two of the three example tasks are marked partial. The security scan reported one high-severity candidate, so the result cannot be described as a zero-leak certification. Financial figures below are recomputed from the displayed per-query costs.
 
 ---
 
@@ -26,7 +27,7 @@
 
 ## Codebase Whole-Workspace AST Ingestion Benchmark
 
-- **Target Workspace:** `C:\Users\topra_n3vq63d\.gemini\antigravity-ide\scratch\TZeroAlgorithm`
+- **Target Workspace:** `[local workspace path redacted]`
 - **Total Files Scanned:** 352 files
 - **Total Lines of Code:** 169,984 lines
 - **Raw Codebase Context:** **1,790,208 tokens**
@@ -38,14 +39,14 @@
 
 - **Total Project Files Audited:** 487 files
 - **Audit Scan Latency:** 3581.4ms
-- **High Severity Plaintext Secret Leaks:** **1** (100% Zero-Leak Guard Certified)
+- **High-Severity Secret Candidates:** **1** (requires manual triage; not a zero-leak result)
 - **Entropy Threshold:** Shannon Entropy $H \ge 4.75$
 
 ## Frontier Model Financial Savings (Monthly Simulation at 5,500 Prompts/Month)
 
 | Model | Provider | Raw Context Cost | T-Zero Context Cost | Net Savings / Query | Monthly Team ROI |
 |:---|:---|:---:|:---:|:---:|:---:|
-| **Anthropic Claude 3.5 Sonnet** | Anthropic | $5.371 | $0.295 | **-5.075** | **+$27,913.83/mo** |
-| **OpenAI GPT-4o** | OpenAI | $4.476 | $0.246 | **-4.229** | **+$23,261.52/mo** |
-| **Google Gemini 1.5 Pro** | Google | $2.238 | $0.123 | **-2.115** | **+$11,630.76/mo** |
-| **DeepSeek V3** | DeepSeek | $0.483 | $0.027 | **-0.457** | **+$2,512.24/mo** |
+| **Anthropic Claude 3.5 Sonnet** | Anthropic | $5.371 | $0.295 | **+$5.076** | **+$27,918.00/mo** |
+| **OpenAI GPT-4o** | OpenAI | $4.476 | $0.246 | **+$4.230** | **+$23,265.00/mo** |
+| **Google Gemini 1.5 Pro** | Google | $2.238 | $0.123 | **+$2.115** | **+$11,632.50/mo** |
+| **DeepSeek V3** | DeepSeek | $0.483 | $0.027 | **+$0.456** | **+$2,508.00/mo** |

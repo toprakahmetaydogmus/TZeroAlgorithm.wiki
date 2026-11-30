@@ -6,13 +6,13 @@
 ---
 name: query_architecture_boundaries
 description: >-
-  Retrieves active T-4 architectural boundaries, operational constraints, and 100% Zero-Leak security rules.
+  Retrieves configured architectural boundaries and operational constraints; retrieved rules do not certify security.
   Activate when the user types "/query_architecture_boundaries" or asks to run query_architecture_boundaries.
 ---
 
 # /query_architecture_boundaries — T-Zero MCP Tool
 
-Retrieves active T-4 architectural boundaries, operational constraints, and 100% Zero-Leak security rules.
+Retrieves configured architectural boundaries and operational constraints. Availability depends on active configuration; retrieved rules are not a security certification.
 
 ## Execution
 Invoke the `query_architecture_boundaries` MCP tool.

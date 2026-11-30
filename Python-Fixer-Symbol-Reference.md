@@ -5,6 +5,7 @@
 > Source-linked AST index for the T-Zero Algorithm Python package.
 
 **Scope:** Modules under `tzero/tzero_fixer/`. This package includes workspace repair operations; inspect each implementation and make backups before running modifying modes.
+**License note:** Copied module-level `License: MIT` strings are source comments, not authoritative package licensing. The repository's current metadata declares `AGPL-3.0-only`; see its [LICENSE](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/LICENSE).
 
 ## Reading this reference
 

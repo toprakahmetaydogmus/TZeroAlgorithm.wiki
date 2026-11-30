@@ -1,5 +1,7 @@
 # T-Zero Algorithm Wiki
 
+> **Documentation is not a feature switch:** Sidebar entries are reference pages, not enabled capabilities. A feature may require a compatible release, optional dependency, client configuration, credentials, or a separately hosted service. Verify availability in the linked source and current setup before assuming it is active.
+
 ![T-Zero Algorithm — source-linked engineering handbook](https://raw.githubusercontent.com/wiki/toprakahmetaydogmus/TZeroAlgorithm/tzero-wiki-banner.svg)
 
 > **A practical engineering handbook for T-Zero Algorithm**

@@ -1,5 +1,6 @@
 > **Repository source:** [`docs/CHANGELOG.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/CHANGELOG.md)  
 > Snapshot of the source document; follow the repository link for the current version.
+> **Historical record:** Entries preserve project release claims at the time they were written. They are not independent verification, current feature availability, or security guarantees; check the linked release, source, and [[Evidence-Boundaries]].
 
 ---
 

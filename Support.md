@@ -54,7 +54,7 @@ Before opening an issue or reaching out, check these resources:
 ## Direct Contact & Enterprise Support
 
 - **Lead Developer & Maintainer:** Toprak Ahmet Aydoğmuş (Siber Akademi)
-- **Email:** `toprakahmetaydogmus0@gmail.com`
+- **Contact:** [GitHub Issues](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/issues)
 - **LinkedIn:** [Toprak Ahmet Aydoğmuş](https://linkedin.com/in/toprak-ahmet-aydo%C4%9Fmu%C5%9F-60462534b/)
 - **Biography & Links:** [hopp.bio/siberegitim](https://hopp.bio/siberegitim)
 

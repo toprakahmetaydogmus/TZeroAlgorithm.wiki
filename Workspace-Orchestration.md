@@ -1,5 +1,6 @@
 > **Repository source:** [`docs/WORKSPACE_ORCHESTRATION.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/WORKSPACE_ORCHESTRATION.md)  
 > Snapshot of the source document; follow the repository link for the current version.
+> **Historical report, not active configuration:** Agent counts, generated rule files, workspace metrics, security results, and cost figures below are not evidence that those settings or processes are currently enabled. Verify files and integrations in the current checkout.
 
 ---
 
