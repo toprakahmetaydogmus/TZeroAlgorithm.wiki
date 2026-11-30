@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title description">
+  <title id="title">T-Zero Algorithm</title>
+  <desc id="description">A dark navy banner with a cyan, blue, and indigo T-Zero mark and the subtitle Source-linked engineering handbook.</desc>
+  <defs>
+    <linearGradient id="mark" x1="86" y1="62" x2="278" y2="254" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22d3ee"/>
+      <stop offset="0.55" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="850" y1="20" x2="1170" y2="310" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22d3ee" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#818cf8" stop-opacity="0.03"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="28" fill="#07111f"/>
+  <rect x="2" y="2" width="1196" height="316" rx="26" fill="none" stroke="#1e3a5f" stroke-width="4"/>
+  <circle cx="1060" cy="158" r="220" fill="url(#glow)"/>
+  <path d="M880 0h320v320H980z" fill="#0b1b2d" opacity="0.6"/>
+  <rect x="52" y="44" width="232" height="232" rx="58" fill="#0b1b2d" stroke="#1e3a5f" stroke-width="5"/>
+  <circle cx="168" cy="160" r="75" fill="none" stroke="url(#mark)" stroke-width="15"/>
+  <path d="M111 116h114M168 116v90" fill="none" stroke="#f8fafc" stroke-linecap="round" stroke-width="15"/>
+  <path d="M168 206h-29" fill="none" stroke="#22d3ee" stroke-linecap="round" stroke-width="15"/>
+  <circle cx="168" cy="160" r="6" fill="#f8fafc"/>
+  <text x="334" y="132" fill="#f8fafc" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="1">T-ZERO</text>
+  <text x="334" y="193" fill="#67e8f9" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="7">ALGORITHM</text>
+  <rect x="337" y="220" width="64" height="4" rx="2" fill="#22d3ee"/>
+  <rect x="408" y="220" width="64" height="4" rx="2" fill="#38bdf8"/>
+  <rect x="479" y="220" width="64" height="4" rx="2" fill="#818cf8"/>
+  <text x="334" y="260" fill="#cbd5e1" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="21" letter-spacing="0.4">SOURCE-LINKED ENGINEERING HANDBOOK</text>
+  <text x="1092" y="276" fill="#64748b" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" letter-spacing="1.5">BUILD · INSPECT · UNDERSTAND</text>
+</svg>

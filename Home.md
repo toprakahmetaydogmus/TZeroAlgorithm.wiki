@@ -1,8 +1,6 @@
 # T-Zero Algorithm Wiki
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/toprakahmetaydogmus/TZeroAlgorithm/main/assets/tzero-logo.svg" alt="T-Zero Algorithm logo" width="112">
-</p>
+![T-Zero Algorithm — source-linked engineering handbook](https://raw.githubusercontent.com/wiki/toprakahmetaydogmus/TZeroAlgorithm/tzero-wiki-banner.svg)
 
 > **A practical engineering handbook for T-Zero Algorithm**
 > Start with the quickstart, find the interface you need, then follow links to implementation details and source documents.
