@@ -1,7 +1,26 @@
 # T-Zero Algorithm Wiki
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/toprakahmetaydogmus/TZeroAlgorithm/main/assets/tzero-logo.svg" alt="T-Zero Algorithm logo" width="112">
+</p>
+
 > **A practical engineering handbook for T-Zero Algorithm**
 > Start with the quickstart, find the interface you need, then follow links to implementation details and source documents.
+
+**Project stack**
+
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/pyproject.toml)
+[![MCP stdio](https://img.shields.io/badge/MCP-stdio-0f766e?style=flat-square)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/server.json)
+[![Rust core](https://img.shields.io/badge/Rust-core-b45309?style=flat-square&logo=rust&logoColor=white)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/tree/main/crates)
+[![AGPL-3.0-only](https://img.shields.io/badge/License-AGPL--3.0--only-6d28d9?style=flat-square)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/LICENSE)
+
+**Jump to**
+
+[![Quickstart](https://img.shields.io/badge/START-Quickstart-0891b2?style=for-the-badge&labelColor=07111f)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/wiki/Start-Here)
+[![Architecture](https://img.shields.io/badge/EXPLORE-Architecture-2563eb?style=for-the-badge&labelColor=07111f)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/wiki/Architecture)
+[![MCP tools](https://img.shields.io/badge/BUILD-MCP%20Tools-6d28d9?style=for-the-badge&labelColor=07111f)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/wiki/MCP-Tool-Reference)
+[![Source index](https://img.shields.io/badge/BROWSE-Source%20Index-4f46e5?style=for-the-badge&labelColor=07111f)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/wiki/Source-Index)
+[![Privacy and safety](https://img.shields.io/badge/TRUST-Privacy%20%26%20Safety-b45309?style=for-the-badge&labelColor=07111f)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/wiki/Privacy-and-Network-Behavior)
 
 **[API Reference](https://tzero-docs.octri.dev)** ·
 **[GitHub Repository](https://github.com/toprakahmetaydogmus/TZeroAlgorithm)** ·
