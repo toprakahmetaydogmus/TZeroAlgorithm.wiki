@@ -1,6 +1,6 @@
-# Start Here
+# T-Zero Algorithm: Start Here
 
-This page gives a compact, reproducible path from installation to a working T-Zero MCP connection. For details and platform-specific variants, follow the linked source documents.
+This page gives a compact, reproducible path from installation to a working T-Zero Algorithm MCP connection. The project is named **T-Zero Algorithm**; `tzero` and `tzero-mcp` are its command and package names. For source-level explanations, see [[Codebase-Internals]] and [[MCP-Tool-Reference]].
 
 ## 1. Choose an installation route
 

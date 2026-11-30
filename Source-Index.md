@@ -1,6 +1,25 @@
-# Source Index
+# T-Zero Algorithm Source Index
 
 This index lists the repository Markdown documents included as Wiki pages. Source files are linked directly so readers can compare this snapshot with the current `main` branch.
+
+## Source-code reference guides
+
+The following pages were generated or written from the tracked source tree and link back to implementation files. They are separate from the imported README/documentation copies below.
+
+- [[Codebase-Internals]] — execution paths, architecture boundaries, metric caveats, and system interfaces.
+- [[Python-Core-Symbol-Reference]] — index to three detailed Python core reference volumes.
+- [[Python-Core-Engine-Reference]] — CLI/MCP entry points, scanners, reducers, and context code.
+- [[Python-Core-Analysis-Reference]] — analysis, security, graph, architecture, and token-related modules.
+- [[Python-Core-Workflow-Reference]] — workspace, integration, and maintenance modules.
+- [[Python-Fixer-Symbol-Reference]] — Fixer package declarations and source docstrings.
+- [[Python-Jarvis-Symbol-Reference]] — Jarvis package declarations and source docstrings.
+- [[Rust-Source-Reference]] — public Rust declarations and adjacent Rust docs.
+- [[MCP-Tool-Reference]] — source-extracted MCP registrations and signatures.
+- [[Tests-Source-Reference]] — test names and source locations; not a substitute for running tests.
+- [[Extension-and-Packaging-Internals]] — VS Code extension and distribution boundaries.
+- [[Anti-REA-Safe-Overview]] — high-level safety-scoped overview.
+
+The symbol references quote source docstrings rather than treating them as proof. Personal contact and wallet-like values are redacted; detailed Anti-REA implementation recipes are intentionally not reproduced.
 
 ## Agent rules and skills
 

@@ -1,8 +1,8 @@
-# MCP Server and OpenAPI Reference
+# T-Zero Algorithm MCP Server and OpenAPI Reference
 
 ## Two separate surfaces
 
-T-Zero exposes more than one interface. They must not be conflated:
+T-Zero Algorithm exposes more than one interface. They must not be conflated:
 
 | Surface | Source of truth | Transport | Endpoint |
 | --- | --- | --- | --- |
@@ -53,35 +53,13 @@ Python module launcher:
 
 Use the configuration format expected by the specific MCP client. The project README contains client-specific paths and auto-setup commands.
 
-## Canonical MCP tools
+## MCP registration modes and tool names
 
-The repository README describes 21 canonical tools and a dynamically discovered runtime catalog. The canonical names listed there are:
+The current implementation in `tzero/tzero_mcp.py` uses two mutually exclusive decorator groups. The default is `canonical`; setting `TZERO_MCP_TOOL_MODE` to `all`, `legacy`, or `47` selects the alternate group.
 
-| Tool | Purpose as documented by the repository |
-| --- | --- |
-| `search_tools` | Discover tools in the runtime catalog. |
-| `build_project_context` | Build a hierarchical code context tree. |
-| `prune_code_snippet` | Extract a focused AST-based snippet. |
-| `manage_architecture_rules` | Manage architecture rules. |
-| `enforce_architecture_rules` | Check architecture boundaries. |
-| `generate_architecture_blueprint` | Produce an architecture document. |
-| `analyze_code_dependencies` | Inspect code dependencies. |
-| `analyze_change_impact` | Estimate downstream impact. |
-| `search_codebase` | Search code locally. |
-| `audit_code_quality` | Run quality-oriented checks. |
-| `verify_security_guard` | Check for possible secrets. |
-| `estimate_token_cost` | Estimate token-related costs. |
-| `query_memory_store` | Query the memory store. |
-| `manage_memory_store` | Manage memory entries. |
-| `orchestrate_agent_swarm` | Coordinate subagent work. |
-| `build_ast_snapshot` | Build an AST snapshot. |
-| `heal_hallucinated_code` | Check or repair unsupported symbols. |
-| `transpile_model_bridge` | Generate cross-language model representations. |
-| `diagnose_and_heal_system` | Diagnose or repair selected local issues. |
-| `generate_architectural_passport` | Generate a structural summary. |
-| `execute_codebase_workflow` | Route composite codebase workflows. |
+An AST scan of the checked-in source finds **14 canonical registrations** and **51 alternate registrations**, with four names shared between those groups. A code comment still labels the alternate group as 47 tools, and the repository README lists 21 canonical names. Those figures disagree with the actual decorator declarations in the source snapshot.
 
-These are descriptions from the project's README, not independent test results. Tool availability and schemas must be confirmed against the installed server's `tools/list` response and the current tests.
+Use the connected server's `tools/list` response as the runtime source of truth for the installed package. The source-derived signatures, handler names, and individual line links are in [[MCP-Tool-Reference]]. This page does not claim that a particular release exposes all names.
 
 ## Hosted Gradio API flow
 

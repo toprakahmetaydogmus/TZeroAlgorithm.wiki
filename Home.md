@@ -1,6 +1,6 @@
-# T-Zero Wiki
+# T-Zero Algorithm Wiki
 
-> **A practical engineering handbook for T-Zero**  
+> **A practical engineering handbook for T-Zero Algorithm**
 > Start with the quickstart, find the interface you need, then follow links to implementation details and source documents.
 
 **[API Reference](https://tzero-docs.octri.dev)** ·
@@ -11,9 +11,9 @@
 
 ---
 
-## What is T-Zero?
+## What is T-Zero Algorithm?
 
-T-Zero is an open-source developer toolset for preparing code context for AI coding assistants. The repository combines a Python package and CLI, an MCP server, AST and source-analysis utilities, editor integrations, Rust crates, a hosted Gradio demonstration, and project automation.
+T-Zero Algorithm is an open-source developer toolset for preparing code context for AI coding assistants. The repository combines a Python package and CLI, an MCP server, AST and source-analysis utilities, editor integrations, Rust crates, a hosted Gradio demonstration, and project automation.
 
 The central workflow is to inspect code structure and produce a smaller, task-relevant representation instead of blindly sending whole files. The repository documents AST-based handling for Python and heuristic or schema-oriented extraction for several other languages. Results depend on the language, parser path, project shape, selected tool, and task.
 
@@ -36,6 +36,13 @@ These are source metadata values. The package installed on a machine or the host
 | --- | --- |
 | Install and configure an editor | [[Start-Here]] |
 | Understand the components and boundaries | [[Repository-Map]] · [[Architecture]] |
+| Follow actual source execution paths | [[Codebase-Internals]] |
+| Browse Python classes, functions, and docstrings | [[Python-Core-Symbol-Reference]] |
+| Inspect the actual MCP handler signatures | [[MCP-Tool-Reference]] |
+| Browse Rust declarations and docs | [[Rust-Source-Reference]] |
+| Find tests by source declaration | [[Tests-Source-Reference]] |
+| Understand extension and package boundaries | [[Extension-and-Packaging-Internals]] |
+| Review safe scope of Anti-REA features | [[Anti-REA-Safe-Overview]] |
 | Connect an MCP client | [[MCP-and-OpenAPI]] |
 | Read the API routes for the hosted demo | [Octri API Reference](https://tzero-docs.octri.dev) |
 | Review privacy and network behavior | [[Privacy-and-Network-Behavior]] |
@@ -48,7 +55,7 @@ These are source metadata values. The package installed on a machine or the host
 
 | Interface | How it runs | Useful for | Important boundary |
 | --- | --- | --- | --- |
-| Local MCP server | MCP over `stdio` | Giving an AI editor access to T-Zero tools | The editor starts the configured local process. The editor may send returned tool output to its configured model provider. |
+| Local MCP server | MCP over `stdio` | Giving an AI editor access to T-Zero Algorithm tools | The editor starts the configured local process. The editor may send returned tool output to its configured model provider. |
 | CLI | Local command-line process | Setup, context tasks, scans, reports, and scripts | File or system changes depend on the exact command and options. Read help and use preview modes where available. |
 | VS Code extension | Commands and views inside VS Code | Editor workflows, status information, and direct commands | Extension behavior and available commands can differ by published version. |
 | Hosted Gradio Space | Public web app with an HTTP API | Trying selected features without a local install | Submitted source code is sent to the hosted service. Do not send private code or credentials. |
@@ -89,11 +96,11 @@ Check `tzero init --help` on your installed version before using a selector.
 ### Verify the installation
 
 ```bash
-tzero --help
+tzero-mcp --version
 tzero-mcp --help
 ```
 
-Restart or reload the editor after changing its MCP configuration. Confirm that T-Zero appears in the editor's MCP/tool panel and inspect the editor's server logs if it does not.
+Restart or reload the editor after changing its MCP configuration. Confirm that T-Zero Algorithm appears in the editor's MCP/tool panel and inspect the editor's server logs if it does not.
 
 ### Generic MCP configuration
 
@@ -130,7 +137,7 @@ Do not add both alternatives under the same server name. Pick one launch method 
 ```mermaid
 flowchart TD
     User["Developer"] --> Client["Editor, script, or CLI"]
-    Client -->|MCP stdio| Server["Local T-Zero MCP server"]
+    Client -->|MCP stdio|     Server["Local T-Zero Algorithm MCP server"]
     Client -->|command| CLI["Local T-Zero CLI"]
     Server --> Tools["Tool catalog"]
     CLI --> Tools
@@ -150,35 +157,28 @@ At a high level:
 
 This diagram is an orientation aid, not a promise that every command traverses the same modules.
 
-## Canonical MCP tool index
+## MCP tools: source-verified registration groups
 
-The repository README lists 21 canonical tool names and describes a larger runtime-discovered catalog. Use the connected server's current `tools/list` result or `search_tools` for the actual installed tool set and schemas.
+The current Python implementation registers two mutually exclusive decorator groups. The default mode is `canonical`; setting `TZERO_MCP_TOOL_MODE` to `all`, `legacy`, or `47` selects the alternate group. An AST scan of `tzero/tzero_mcp.py` finds 14 canonical registrations and 51 alternate registrations, with four names shared between those groups. A nearby source comment still says 47 for the alternate group, and the README advertises a different count. This is a source/documentation discrepancy, not a promise that every installed server exposes all names.
 
-| Tool | Purpose described in the repository |
+| Canonical tool | Handler purpose at a glance |
 | --- | --- |
-| `search_tools` | Discover tools in the runtime catalog. |
-| `build_project_context` | Build a hierarchical project context tree. |
-| `prune_code_snippet` | Extract a focused AST-based representation of a snippet. |
-| `manage_architecture_rules` | Manage architecture rules. |
-| `enforce_architecture_rules` | Check architectural boundaries. |
-| `generate_architecture_blueprint` | Generate an architecture document. |
-| `analyze_code_dependencies` | Inspect imports and dependency relationships. |
-| `analyze_change_impact` | Estimate downstream change impact. |
-| `search_codebase` | Search code locally. |
-| `audit_code_quality` | Run quality-oriented checks. |
-| `verify_security_guard` | Check for possible secrets. |
+| `build_project_context` | Build project context. |
+| `prune_code_snippet` | Prune a supplied code snippet. |
+| `manage_architecture_rules` | Read or manage architecture rules. |
+| `enforce_architecture_rules` | Check configured architecture boundaries. |
+| `generate_architecture_blueprint` | Generate an architecture blueprint. |
+| `analyze_code_dependencies` | Inspect dependency relationships. |
+| `analyze_change_impact` | Analyze impact for a requested change. |
+| `search_codebase` | Search the codebase. |
+| `audit_code_quality` | Run code-quality analysis. |
+| `verify_security_guard` | Run the security-guard check. |
 | `estimate_token_cost` | Estimate token-related cost. |
-| `query_memory_store` | Query the memory store. |
+| `query_memory_store` | Query stored memory. |
 | `manage_memory_store` | Manage memory entries. |
-| `orchestrate_agent_swarm` | Coordinate subagent work. |
-| `build_ast_snapshot` | Build an AST snapshot. |
-| `heal_hallucinated_code` | Check or repair unsupported symbols. |
-| `transpile_model_bridge` | Produce cross-language model representations. |
-| `diagnose_and_heal_system` | Diagnose or repair selected local issues. |
-| `generate_architectural_passport` | Generate a structural summary. |
-| `execute_codebase_workflow` | Route composite codebase workflows. |
+| `orchestrate_agent_swarm` | Route a goal through the agent orchestration path. |
 
-Tool descriptions above summarize the repository README. They are not independent proof of behavior, and the active runtime may expose a different catalog.
+This short list is not the complete API contract. Read [[MCP-Tool-Reference]] for all 65 source registrations, signatures, handler names, and source links. For a live client, the server's `tools/list` result is authoritative.
 
 ## Language-analysis overview
 
@@ -192,7 +192,7 @@ The repository README distinguishes parser techniques rather than claiming that 
 | Rust | Heuristic grammar and regular expressions | Treat extraction as heuristic; confirm visibility and signature handling. |
 | SQL, Prisma, GraphQL | Declarative schema reducer | Schema-oriented extraction is different from general-purpose language parsing. |
 
-For exact supported constructs and limitations, consult [[Project-Overview]], the source modules, and tests for the language being used.
+For exact supported constructs and limitations, consult [[Project-Overview]], [[Codebase-Internals]], the symbol references, and tests for the language being used.
 
 ## The hosted API and its limits
 
@@ -270,6 +270,17 @@ For contribution requirements, use [[Contributing-Guidelines]]. For the current 
 
 ### Architecture and engineering
 
+- [[Codebase-Internals]]
+- [[Python-Core-Symbol-Reference]]
+- [[Python-Core-Engine-Reference]]
+- [[Python-Core-Analysis-Reference]]
+- [[Python-Core-Workflow-Reference]]
+- [[Python-Fixer-Symbol-Reference]]
+- [[Python-Jarvis-Symbol-Reference]]
+- [[Rust-Source-Reference]]
+- [[MCP-Tool-Reference]]
+- [[Tests-Source-Reference]]
+- [[Extension-and-Packaging-Internals]]
 - [[Architecture]]
 - [[Repository-Map]]
 - [[Developer-Walkthrough]]
@@ -280,6 +291,7 @@ For contribution requirements, use [[Contributing-Guidelines]]. For the current 
 
 ### Security and evidence
 
+- [[Anti-REA-Safe-Overview]]
 - [[Privacy-and-Network-Behavior]]
 - [[Security-Review]]
 - [[Security-Reporting]]
@@ -331,4 +343,4 @@ This Wiki is organized around the repository's tracked documentation and metadat
 - `server.json`, `pyproject.toml`, `openapi.yaml`, source modules, and tests are the best references for machine-readable contracts and implementation details.
 - The hosted OpenAPI spec and the source package may describe different deployment versions.
 
-**License:** T-Zero declares `AGPL-3.0-only`; see the repository's [LICENSE](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/LICENSE) and [NOTICE](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/NOTICE).
+**License:** T-Zero Algorithm declares `AGPL-3.0-only`; see the repository's [LICENSE](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/LICENSE) and [NOTICE](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/NOTICE).
