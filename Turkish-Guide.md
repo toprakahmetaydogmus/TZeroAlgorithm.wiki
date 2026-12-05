@@ -1,6 +1,6 @@
 > **Repository source:** [`docs/README.tr.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/README.tr.md)  
 > Snapshot of the source document; follow the repository link for the current version.
-> **Güncellik ve güvenlik notu:** Bu sayfa kaynak README'nin tarihsel bir anlık görüntüsüdür; araç sayıları, test rozetleri ve güvenlik iddiaları eskimiş veya bağımsız doğrulamadan geçmemiş olabilir. Güncel MCP kayıtları için [[MCP-Tool-Reference|MCP Araç Referansı]], veri sınırları için [[Privacy-and-Network-Behavior|Gizlilik ve Ağ Davranışı]] sayfasına bakın.
+> **Güncellik ve güvenlik notu:** Bu sayfa kaynak README'nin tarihsel bir anlık görüntüsüdür; araç sayıları, test rozetleri ve güvenlik iddiaları eskimiş veya bağımsız doğrulamadan geçmemiş olabilir. Anti-REA/Armor, `12.3.5` sürümünde standart paketten kaldırıldı; güncel durum için [[Anti-REA-Safe-Overview]] sayfasına bakın. Güncel MCP kayıtları için [[MCP-Tool-Reference|MCP Araç Referansı]], veri sınırları için [[Privacy-and-Network-Behavior|Gizlilik ve Ağ Davranışı]] sayfasına bakın.
 
 ---
 
@@ -14,11 +14,11 @@ AST analizi ve kelime tabanlı kod araması yerel çalışır. Ağ kullanan öze
 
 <!-- Rozetler 1. Kademe: Dağıtım, Sürüm ve Ölçek -->
 [![GitHub Sürüm](https://img.shields.io/github/v/release/toprakahmetaydogmus/TZeroAlgorithm?style=flat-square&logo=github&color=38bdf8)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases)
-[![PyPI](https://img.shields.io/badge/pypi-v12.3.4-3b82f6?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/tzero-mcp/)
-[![npm](https://img.shields.io/badge/npm-v12.3.4-cb3837?style=flat-square&logo=npm)](https://www.npmjs.com/package/tzero-mcp)
-[![VS Code](https://img.shields.io/badge/vscode-v12.3.4-007acc?style=flat-square&logo=visualstudiocode&logoColor=white)](https://marketplace.visualstudio.com/items?itemName=siber-akademi.tzero-vscode)
-[![Open VSX](https://img.shields.io/badge/open--vsx-v12.3.4-8b5cf6?style=flat-square&logo=openvsx&logoColor=white)](https://open-vsx.org/extension/siber-akademi/tzero-vscode)
-[![İndirmeler](https://img.shields.io/badge/downloads-20%2C880%2B-10b981?style=flat-square&logo=git)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases)
+[![PyPI](https://img.shields.io/pypi/v/tzero-mcp?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/tzero-mcp/)
+[![npm](https://img.shields.io/npm/v/tzero-mcp?style=flat-square&logo=npm)](https://www.npmjs.com/package/tzero-mcp)
+[![VS Code](https://img.shields.io/visual-studio-marketplace/v/siber-akademi.tzero-vscode?style=flat-square&logo=visualstudiocode&logoColor=white)](https://marketplace.visualstudio.com/items?itemName=siber-akademi.tzero-vscode)
+[![Open VSX](https://img.shields.io/open-vsx/v/siber-akademi/tzero-vscode?style=flat-square&logo=openvsx&logoColor=white)](https://open-vsx.org/extension/siber-akademi/tzero-vscode)
+[![İndirmeler](https://img.shields.io/github/downloads/toprakahmetaydogmus/TZeroAlgorithm/total?style=flat-square&logo=git)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases)
 [![Yıldızlar](https://img.shields.io/github/stars/toprakahmetaydogmus/TZeroAlgorithm?style=flat-square&logo=github&color=f59e0b)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/stargazers)
 
 <!-- Rozetler 2. Kademe: Mühendislik Kalitesi, Güvenlik, Testler ve Yönetişim -->

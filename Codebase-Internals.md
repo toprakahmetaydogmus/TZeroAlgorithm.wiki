@@ -8,7 +8,7 @@ This page explains how the tracked implementation is divided and how its main en
 
 The project is **T-Zero Algorithm**. Its Python distribution is named `tzero-mcp`; its import package is `tzero`; and the MCP server is exposed through a `tzero-mcp` executable. These are related names, not interchangeable package identifiers.
 
-The package metadata currently declares version `12.3.4`, Python `>=3.11`, and license `AGPL-3.0-only`. The registry manifest and distribution files should be checked for the version actually installed by a client.
+The repository package metadata currently declares version `12.4.4`, Python `>=3.11`, and license `AGPL-3.0-only`. The registry manifest and distribution files should still be checked for the version actually installed by a client.
 
 Sources: [`pyproject.toml`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/pyproject.toml), [`server.json`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/server.json).
 
@@ -17,7 +17,7 @@ Sources: [`pyproject.toml`](https://github.com/toprakahmetaydogmus/TZeroAlgorith
 | Layer | Main tracked location | Responsibility visible in source |
 | --- | --- | --- |
 | Python package | `tzero/` | CLI, MCP server, context reduction, scanners, analysis tools, configuration, and feature modules. |
-| Python subpackages | `tzero/tzero_fixer/`, `tzero/tzero_jarvis/`, `tzero/anti_rea/` | Fixer/orchestration components, Jarvis components, and Anti-REA protection components. |
+| Python subpackages | `tzero/tzero_fixer/`, `tzero/tzero_jarvis/` | Fixer and Jarvis components. Anti-REA modules and entry points were removed in v12.3.5; see [[Anti-REA-Safe-Overview]]. |
 | Rust core | `crates/tzero_core/` | Tree-sitter pruning, context and graph analysis, token utilities, and Python/C-facing exports. |
 | Rust Jarvis core | `crates/tzero_jarvis_core/` | A separate Rust library and binary containing the modules listed in its crate source. |
 | VS Code extension | `extensions/vscode/` | Registers editor commands and views, invokes the installed CLI, and formats returned metrics. |
@@ -43,7 +43,7 @@ The installed executable-to-function mapping comes from `[project.scripts]` in `
 | `tzero-sync` | `tzero.tzero_sync:main` | Workspace rule synchronization entry point. |
 | `tzero-cost` | `tzero.tzero_cost:main` | Token-cost command entry point. |
 | `tzero-drift` | `tzero.tzero_drift:main` | Instruction/configuration drift command entry point. |
-| `tzero-fixer` / `tzero-explain` / `tzero-armor` / `tzero-radar` | `tzero.tzero_v3:main` | Shared CLI router; the executable name alone does not identify a unique implementation path. |
+| `tzero-fixer` / `tzero-explain` / `tzero-radar` | `tzero.tzero_v3:main` | Shared CLI router; the executable name alone does not identify a unique implementation path. |
 
 `tzero/__init__.py` declares lazy exports through `__getattr__`. It also attempts terminal initialization at import time and suppresses exceptions from that optional initialization. Importing the package therefore is not strictly a no-side-effect operation.
 
@@ -53,9 +53,9 @@ Sources: [`pyproject.toml`](https://github.com/toprakahmetaydogmus/TZeroAlgorith
 
 ## Main CLI routing
 
-The `tzero` console entry point calls `main()` in `tzero/tzero_v3.py`. That function handles selected positional commands early, then defines the main argparse interface and dispatches operations. Examples of early routes in the source include editor initialization, local CI, share/sponsor/promo helpers, rule export, ROI display, and Anti-REA-related commands. The later parser covers scanning, context, review, audit, search, cost, sync, hooks, and other features.
+The `tzero` console entry point calls `main()` in `tzero/tzero_v3.py`. That function handles selected positional commands early, then defines the main argparse interface and dispatches operations. Examples of early routes in the source include editor initialization, local CI, share/sponsor/promo helpers, rule export, and ROI display. The later parser covers scanning, context, review, audit, search, cost, sync, hooks, and other features.
 
-The CLI is a router as well as a large implementation module. Many operations delegate to dedicated modules, but the routing branches and feature implementations do not all share one uniform execution model. Inspect the specific argument branch before assuming its filesystem, network, or process effects.
+The CLI is a router as well as a large implementation module. Many operations delegate to dedicated modules, but the routing branches and feature implementations do not all share one uniform execution model. Inspect the specific argument branch before assuming its filesystem, network, or process effects. Anti-REA/Armor command examples in older release material are historical and are not present in the current package.
 
 Source: [`tzero/tzero_v3.py`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/tzero/tzero_v3.py#L9465).
 

@@ -1,0 +1,14 @@
+> **Repository source:** [`docs/releases/v12.3.6.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/releases/v12.3.6.md)
+> Snapshot of the tracked release note; check the linked release for the canonical publication.
+
+---
+
+# T-Zero v12.3.6
+
+- Desktop startup keeps community information local and no longer opens promotional windows automatically.
+- Large file lists render in batches. File search updates after a short pause, and security audits run off the interface thread.
+- Web Console starts a local server and opens its loopback address. Windows Git commands run without flashing a console window.
+- MCP security and local CI actions no longer install or remove Git hooks. Hook management remains available in the CLI.
+- The npm release is built from the canonical Python source tree. Publication checks that the exact version becomes visible in the public registry.
+
+Release changes: https://github.com/toprakahmetaydogmus/TZeroAlgorithm/pull/57

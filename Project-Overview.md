@@ -1,5 +1,5 @@
 > **Repository source:** [`README.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/README.md)  
-> Archived README snapshot. Some counts, release claims, and security language may be outdated or unverified. For current implementation details, see [[Codebase-Internals]], [[MCP-Tool-Reference]], [[Privacy-and-Network-Behavior]], and [[Evidence-Boundaries]].
+> Archived README snapshot. It preserves historical claims and features, including Anti-REA material that is not present in the current release. Anti-REA and its entry points were removed in v12.3.5. For current implementation details, see [[Home]], [[Codebase-Internals]], [[MCP-Tool-Reference]], [[Privacy-and-Network-Behavior]], and [[Evidence-Boundaries]].
 
 ---
 
@@ -260,7 +260,7 @@ code --install-extension dist/tzero-vscode-12.3.4.vsix
 <a id="historical-readme-mcp-catalog"></a>
 ## Historical README-era MCP catalog
 
-This table preserves names and descriptions from an older README snapshot; it is **not** the current API contract, and its entries have not been independently re-verified here. The checked-in Python source currently declares 14 canonical and 51 alternate registrations across mutually exclusive modes, with four names shared between groups. The runtime list depends on the installed version and `TZERO_MCP_TOOL_MODE`; query the server's `tools/list` response. See [[MCP-Tool-Reference]] for source-linked declarations.
+This table preserves names and descriptions from an older README snapshot; it is **not** the current API contract, and its entries have not been independently re-verified here. The historical README-era source scan recorded 14 canonical and 51 alternate registrations across mutually exclusive modes, but those counts are not current guarantees. The runtime list depends on the installed version and `TZERO_MCP_TOOL_MODE`; query the server's `tools/list` response. See [[MCP-Tool-Reference]] for the older source-linked declarations.
 
 | Tool Name | Scope | Purpose |
 | :--- | :---: | :--- |

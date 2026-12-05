@@ -18,7 +18,7 @@ The repository manifest identifies:
 
 - MCP server name: `io.github.toprakahmetaydogmus/tzero`
 - Package: `tzero-mcp`
-- Manifest version in the source snapshot: `12.3.4`
+- Current manifest version: `12.4.4`
 - Transport: `stdio`
 
 The JSON manifest is the authoritative machine-readable package metadata. Always compare it with the version of the package actually installed in the client.
@@ -55,11 +55,11 @@ Use the configuration format expected by the specific MCP client. The project RE
 
 ## MCP registration modes and tool names
 
-The current implementation in `tzero/tzero_mcp.py` uses two mutually exclusive decorator groups. The default is `canonical`; setting `TZERO_MCP_TOOL_MODE` to `all`, `legacy`, or `47` selects the alternate group.
-
-An AST scan of the checked-in source finds **14 canonical registrations** and **51 alternate registrations**, with four names shared between those groups. A code comment still labels the alternate group as 47 tools, and the repository README lists 21 canonical names. Those figures disagree with the actual decorator declarations in the source snapshot.
+The implementation in `tzero/tzero_mcp.py` uses canonical and alternate registration groups. The default mode is `canonical`; setting `TZERO_MCP_TOOL_MODE` to `all`, `legacy`, or `47` selects the alternate group. Tool names and counts can change between releases.
 
 Use the connected server's `tools/list` response as the runtime source of truth for the installed package. The source-derived signatures, handler names, and individual line links are in [[MCP-Tool-Reference]]. This page does not claim that a particular release exposes all names.
+
+The linked [[MCP-Tool-Reference]] was generated from an older source snapshot. It may list tools that were renamed or removed; verify its linked declarations against the current source.
 
 ## Hosted Gradio API flow
 
@@ -73,7 +73,7 @@ The observed route prefix is `/gradio_api`. Calls use an asynchronous two-step p
 2. Read the returned `event_id`.
 3. `GET /gradio_api/call/{api_name}/{event_id}` and consume its `text/event-stream` response.
 
-The spec includes these named operations:
+The tracked OpenAPI document reports version `12.3.3` and includes these operations in that hosted-API snapshot:
 
 - `process_code_compression`
 - `run_hallucination_guard_controller`
@@ -84,7 +84,7 @@ The spec includes these named operations:
 - `generate_mcp_config_controller`
 - `_run_anti_rea_audit_controller`
 
-The UI may expose additional generated or duplicate callback names. They are not included in the curated OpenAPI surface.
+The Anti-REA route is present in the older hosted OpenAPI snapshot; Anti-REA was removed from the standard package in v12.3.5. The public Space is deployed separately and can lag or differ from the current local package. The UI may expose additional generated or duplicate callback names not included in this curated spec.
 
 ## Data handling warning
 
@@ -94,7 +94,7 @@ The local `stdio` MCP server and local CLI have different data boundaries. Remot
 
 ## Version drift
 
-The source manifest reports `12.3.4`. The hosted OpenAPI description records the Space UI version observed when that spec was prepared, which may differ from `main`. Treat hosted request schemas as deployment-specific and re-check `/gradio_api/info` and the live Space before depending on them.
+The current source manifest reports `12.4.4`; the tracked OpenAPI description reports the hosted UI version `12.3.3`. Treat hosted request schemas as deployment-specific and re-check `/gradio_api/info` and the live Space before depending on them.
 
 ## References
 

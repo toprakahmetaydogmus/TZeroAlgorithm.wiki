@@ -2,6 +2,8 @@
 
 This page gives a compact, reproducible path from installation to a working T-Zero Algorithm MCP connection. The project is named **T-Zero Algorithm**; `tzero` and `tzero-mcp` are its command and package names. For source-level explanations, see [[Codebase-Internals]] and [[MCP-Tool-Reference]].
 
+> **Security note (reviewed 2026-12-05):** Do not install or run `tzero-mcp@12.3.0`; GitHub advisory [GHSA-pm3r-rxg9-cj5j](https://github.com/advisories/GHSA-pm3r-rxg9-cj5j) marks that exact version affected and lists no patched version. npm's current `latest` tag is `12.4.4`, but the advisory itself has not been amended. See [[NPM-Installer-Guide]] before using an older pinned version.
+
 ## 1. Choose an installation route
 
 ### Python package
@@ -90,9 +92,9 @@ Restart or reload the editor after changing its MCP configuration. Confirm the s
 
 ## 4. Try the core workflow
 
-The repository describes `build_project_context` as the hierarchical context-tree builder and `prune_code_snippet` as a focused AST pruning tool. Use `search_tools` to discover the runtime catalog rather than assuming every optional tool is exposed by every package build.
+The repository describes `build_project_context` as the hierarchical context-tree builder and `prune_code_snippet` as a focused AST pruning tool. Query the connected server's standard MCP `tools/list` method to discover the runtime catalog rather than assuming every optional tool is exposed by every package build.
 
-For the complete, versioned tool list, inspect the repository README and tests alongside the installed server's `tools/list` result.
+Older README and Wiki tool lists may not match the installed version; treat the connected server's `tools/list` result as authoritative.
 
 ## 5. Choose the correct interface
 

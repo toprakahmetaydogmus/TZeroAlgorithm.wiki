@@ -1,10 +1,10 @@
 # T-Zero Algorithm Source Index
 
-This index lists the repository Markdown documents included as Wiki pages. Source files are linked directly so readers can compare this snapshot with the current `main` branch.
+This index links repository-derived snapshots and Wiki-specific guides. Source files are linked directly so readers can compare them with the current `main` branch. Source-line counts describe the source at the last export; pages marked as expanded or rewritten also contain Wiki editorial updates.
 
 ## Source-code reference guides
 
-The following pages were generated or written from the tracked source tree and link back to implementation files. They are separate from the imported README/documentation copies below.
+The following pages were generated or written from a historical source snapshot and link back to implementation files. Several references identify themselves as version `12.3.4`; the repository package is now `12.4.4`, and Anti-REA was removed in `12.3.5`. Use these as navigation aids, not as a current feature inventory; the linked `main` source and installed server's `tools/list` are authoritative.
 
 - [[Codebase-Internals]] — execution paths, architecture boundaries, metric caveats, and system interfaces.
 - [[Python-Core-Symbol-Reference]] — index to three detailed Python core reference volumes.
@@ -23,7 +23,7 @@ The symbol references quote source docstrings rather than treating them as proof
 
 ## Agent rules and skills
 
-| Wiki page | Repository source | Lines in exported page |
+| Wiki page | Repository source | Source lines / Wiki note |
 | --- | --- | ---: |
 | [[Agent-Rule-tzero-context]] | [`.agents/rules/tzero-context.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/.agents/rules/tzero-context.md) | 66 |
 | [[Agent-Rule-tzero-rules]] | [`.agents/rules/tzero-rules.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/.agents/rules/tzero-rules.md) | 15 |
@@ -57,7 +57,7 @@ The symbol references quote source docstrings rather than treating them as proof
 
 ## GitHub governance and contribution
 
-| Wiki page | Repository source | Lines in exported page |
+| Wiki page | Repository source | Source lines / Wiki note |
 | --- | --- | ---: |
 | [[Code-of-Conduct]] | [`.github/CODE_OF_CONDUCT.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/.github/CODE_OF_CONDUCT.md) | 61 |
 | [[Contributing-Guidelines]] | [`.github/CONTRIBUTING.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/.github/CONTRIBUTING.md) | 76 |
@@ -75,13 +75,13 @@ The symbol references quote source docstrings rather than treating them as proof
 | [[Video-Assets]] | [`assets/video/README.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/assets/video/README.md) | 28 |
 | [[Claude-Agent-Instructions]] | [`CLAUDE.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/CLAUDE.md) | 66 |
 | [[Gemini-Agent-Instructions]] | [`GEMINI.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/GEMINI.md) | 59 |
-| [[Privacy-and-Network-Behavior]] | [`PRIVACY.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/PRIVACY.md) | 42 |
+| [[Privacy-and-Network-Behavior]] | [`PRIVACY.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/PRIVACY.md) | Expanded; source linked |
 | [[Project-Overview]] | [`README.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/README.md) | 780 |
-| [[Security-Review]] | [`SECURITY-REVIEW.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/SECURITY-REVIEW.md) | 112 |
+| [[Security-Review]] | [`SECURITY-REVIEW.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/SECURITY-REVIEW.md) | Expanded; source linked |
 
 ## Project documentation and release history
 
-| Wiki page | Repository source | Lines in exported page |
+| Wiki page | Repository source | Source lines / Wiki note |
 | --- | --- | ---: |
 | [[Architecture]] | [`docs/ARCHITECTURE.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/ARCHITECTURE.md) | 42 |
 | [[Changelog]] | [`docs/CHANGELOG.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/CHANGELOG.md) | 759 |
@@ -107,6 +107,16 @@ The symbol references quote source docstrings rather than treating them as proof
 | [[Release-Notes-12.3.1]] | [`docs/releases/v12.3.1.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/releases/v12.3.1.md) | 12 |
 | [[Release-Notes-12.3.2]] | [`docs/releases/v12.3.2.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/releases/v12.3.2.md) | 12 |
 | [[Release-Notes-12.3.3]] | [`docs/releases/v12.3.3.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/releases/v12.3.3.md) | 12 |
+| [[Release-Notes-12.3.5]] | [`docs/releases/v12.3.5.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/releases/v12.3.5.md) | Current source |
+| [[Release-Notes-12.3.6]] | [`docs/releases/v12.3.6.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/releases/v12.3.6.md) | Current source |
+| [[Release-Notes-12.3.7]] | [`docs/releases/v12.3.7.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/releases/v12.3.7.md) | Current source |
+| [[Release-Notes-12.3.8]] | [`docs/releases/v12.3.8.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/releases/v12.3.8.md) | Current source |
+| [[Release-Notes-12.3.9]] | [`docs/releases/v12.3.9.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/releases/v12.3.9.md) | Current source |
+| [[Release-Notes-12.4.0]] | [`docs/releases/v12.4.0.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/releases/v12.4.0.md) | Current source |
+| [[Release-Notes-12.4.1]] | [`docs/releases/v12.4.1.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/releases/v12.4.1.md) | Current source |
+| [[Release-Notes-12.4.2]] | [`docs/releases/v12.4.2.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/releases/v12.4.2.md) | Current source |
+| [[Release-Notes-12.4.3]] | [`docs/releases/v12.4.3.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/releases/v12.4.3.md) | Current source |
+| [[Release-Notes-12.4.4]] | [`docs/releases/v12.4.4.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/releases/v12.4.4.md) | Current source |
 | [[Roadmap]] | [`docs/ROADMAP.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/ROADMAP.md) | 109 |
 | [[Developer-Walkthrough]] | [`docs/WALKTHROUGH.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/WALKTHROUGH.md) | 177 |
 | [[Whitepaper]] | [`docs/WHITE_PAPER_TZERO_V10.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/WHITE_PAPER_TZERO_V10.md) | 248 |
@@ -116,11 +126,11 @@ The symbol references quote source docstrings rather than treating them as proof
 
 ## Packages, clients, and hosted surfaces
 
-| Wiki page | Repository source | Lines in exported page |
+| Wiki page | Repository source | Source lines / Wiki note |
 | --- | --- | ---: |
 | [[VSCode-Extension-Guide]] | [`extensions/vscode/README.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/extensions/vscode/README.md) | 85 |
 | [[Hugging-Face-Deployment]] | [`huggingface-space/README.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/huggingface-space/README.md) | 34 |
 | [[Installer-npm-CHANGELOG]] | [`installers/npm/CHANGELOG.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/installers/npm/CHANGELOG.md) | 75 |
 | [[NPM-Package-Contributing]] | [`installers/npm/CONTRIBUTING.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/installers/npm/CONTRIBUTING.md) | 76 |
-| [[NPM-Installer-Guide]] | [`installers/npm/README.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/installers/npm/README.md) | 45 |
+| [[NPM-Installer-Guide]] | [`installers/npm/README.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/installers/npm/README.md) | Updated guide; source linked |
 | [[Showcase-Project]] | [`tzero-showcase/README.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/tzero-showcase/README.md) | 59 |

@@ -1,5 +1,6 @@
 > **Repository source:** [`AI_INSPECTION.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/AI_INSPECTION.md)  
 > Snapshot of the source document; follow the repository link for the current version.
+> **Version note:** This snapshot is labeled `12.3.4`. The repository package is now `12.4.4`; validate commands, tool names, and feature claims against current source and the connected server's `tools/list`.
 
 ---
 

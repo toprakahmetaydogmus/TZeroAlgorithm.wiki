@@ -1,6 +1,7 @@
 > **Repository source:** [`huggingface-space/README.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/huggingface-space/README.md)  
 > Snapshot of the source document; follow the repository link for the current version.
 > **Status:** This page mirrors project-authored Space metadata and description. It does not independently verify the live deployment, benchmark values, or security claims. A hosted demo is a separate networked service; review [[Privacy-and-Network-Behavior]] before sending it code.
+> **Historical feature note:** The Anti-REA wording and lab link below come from an older Space metadata snapshot. Anti-REA was removed from the standard package in v12.3.5; this page does not establish whether the separately hosted Space still exposes that feature.
 
 ---
 

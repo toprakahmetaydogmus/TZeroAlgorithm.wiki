@@ -1,45 +1,85 @@
 > **Repository source:** [`installers/npm/README.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/installers/npm/README.md)  
-> Snapshot of the source document; follow the repository link for the current version.
+> This guide was reviewed against the current source and npm registry on 2026-12-05. Registry metadata and advisory status can change; verify before installing.
 
----
+# Install T-Zero from npm
 
-# tzero-mcp
+The npm package is `tzero-mcp`. As of 2026-12-05, npm's `latest` tag is
+`12.4.4`. The package launches the Python engine, so Python `>=3.11` must be
+available on the machine.
 
-> **Deterministic AST Context Compressor, 95% Token Reducer & 20-Tool MCP Server for Cursor, Claude Desktop, Antigravity & Copilot.**
+## Run without a global install
 
-[![npm version](https://img.shields.io/npm/v/tzero-mcp.svg?color=cb3837&logo=npm)](https://www.npmjs.com/package/tzero-mcp)
-[![License: AGPL-3.0-only](https://img.shields.io/badge/License-AGPL--3.0--only-yellow.svg)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/LICENSE)
-[![Socket Badge](https://socket.dev/api/badge/npm/package/tzero-mcp)](https://socket.dev/npm/package/tzero-mcp)
-[![Product Hunt](https://img.shields.io/badge/Product%20Hunt-T--Zero%20Launch-DA552F?style=flat-square&logo=producthunt&logoColor=white)](https://www.producthunt.com/products/tzeroalgorithm?launch=tzeroalgorithm)
-[![GitHub Stars](https://img.shields.io/github/stars/toprakahmetaydogmus/TZeroAlgorithm?style=social)](https://github.com/toprakahmetaydogmus/TZeroAlgorithm)
+Use the current npm release:
 
----
+```bash
+npx -y tzero-mcp@latest
+```
 
-### Open-Source Engineering (Please Star Our Repo!)
+For a global CLI installation:
 
-Hi! I'm **Toprak Ahmet Aydoğmuş** from **Siber Akademi**. I created T-Zero from scratch to eliminate token limits, reduce prompt costs by up to 95%, and stop AI coding hallucinations using deterministic Abstract Syntax Tree (AST) analysis.
+```bash
+npm install -g tzero-mcp@latest
+```
 
-If this package helps your engineering team or AI workflows:  
-⭐ **Please give our repository a STAR on GitHub:**  
-👉 **[https://github.com/toprakahmetaydogmus/TZeroAlgorithm](https://github.com/toprakahmetaydogmus/TZeroAlgorithm)**  
-*100% Free & Open-Source under AGPL-3.0-only. Thank you! 🚀*
+The package README also documents automatic setup for detected editors:
 
----
+```bash
+npx -y tzero-mcp --init all
+```
 
-## Security advisory
+Review the command's help and intended configuration changes before using it.
+Client support and commands can change between releases.
 
-GitHub flags **`tzero-mcp@12.3.0`** in [GHSA-pm3r-rxg9-cj5j](https://github.com/advisories/GHSA-pm3r-rxg9-cj5j). If you installed or ran that version, follow the advisory's remediation guidance. GitHub lists no patched version.
+## MCP client configuration
 
-This npm package uses a separate Python interpreter. It requires Python dependencies to be installed explicitly for that interpreter. See the [source repository](https://github.com/toprakahmetaydogmus/TZeroAlgorithm) for setup instructions and [network and system behavior](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/PRIVACY.md).
+For a client that accepts the standard `mcpServers` shape:
 
-## Key Capabilities
+```json
+{
+  "mcpServers": {
+    "tzero": {
+      "command": "npx",
+      "args": ["-y", "tzero-mcp@latest"]
+    }
+  }
+}
+```
 
-- **95% Deterministic Token Reduction:** Compresses source code into AST skeletons preserving function signatures, type annotations, and docstrings while pruning redundant logic bodies.
-- **Secret scanning:** Deep Shannon Entropy ($H \ge 4.75$) scanner for API keys and secrets before LLM context ingestion.
-- **Reality-Lock Pre-Flight:** Catches hallucinations before code execution by validating imports and call hierarchies against real AST nodes.
-- **20 Native Developer Tools:** AST PageRank, call-chain tracer, BM25 semantic hybrid search, change blast radius analyzer, and system doctor.
-- **Local AST parsing and lexical search:** These operations run on the machine hosting T-Zero.
+Restart or reload the client after editing its configuration, then verify the
+server appears in the client's tool list. See [[MCP-and-OpenAPI]] for the
+distinction between the local `stdio` server and the separate hosted HTTP API.
 
-## License
+## Runtime and data boundaries
 
-AGPL-3.0-only © [Toprak Ahmet Aydoğmuş](https://github.com/toprakahmetaydogmus)
+- The npm launcher uses an available Python runtime; npm installation alone
+  does not install every Python dependency needed by every tool.
+- Local AST parsing and lexical search run on the machine hosting T-Zero.
+- MCP results are returned to the connected client. A remote model configured
+  in that client may receive those results according to its settings.
+- Optional remote providers and hosted demos send the data specified in
+  [[Privacy-and-Network-Behavior]].
+
+## Security advisory for `12.3.0`
+
+GitHub advisory [GHSA-pm3r-rxg9-cj5j](https://github.com/advisories/GHSA-pm3r-rxg9-cj5j)
+identifies exactly `tzero-mcp@12.3.0` and currently lists **no patched version**.
+The tagged source had an automatic Pollinations fallback when local Ollama was
+unavailable; prompts and system instructions could be sent to the remote service,
+and an HTTP-error fallback placed prompt text in a GET URL. Later source releases
+removed that integration, and npm currently lists `12.4.4`, but neither fact
+changes the official advisory's status. Do not install or run `12.3.0`; if you
+did, follow GitHub's remediation guidance.
+
+The npm registry no longer serves the `12.3.0` metadata or tarball. The GitHub
+release archive was inspected statically, but cannot prove byte-for-byte
+identity with the original npm artifact. Read [[Security-Review]] for the full
+evidence and limitations. The advisory review request is
+[github/advisory-database#12015](https://github.com/github/advisory-database/issues/12015).
+
+## Current release notes
+
+- [[Release-Notes-12.4.4]]
+- [All GitHub releases](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases)
+
+For a full feature list and licensing details, see the
+[current npm README](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/installers/npm/README.md).

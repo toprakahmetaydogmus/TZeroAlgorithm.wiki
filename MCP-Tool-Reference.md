@@ -4,7 +4,9 @@
 
 ## Important: source version and runtime list
 
-The implementation selects one registration group. The default `TZERO_MCP_TOOL_MODE` is `canonical`; setting it to `all`, `legacy`, or `47` selects the alternate group. The checked-in decorators contain 14 canonical names and 51 alternate names (65 registrations across mutually exclusive modes). A source comment still refers to 47 alternate tools. Use the connected server's `tools/list` response for the installed build; comments, README counts, and this index can become stale.
+> **Historical snapshot:** This reference was generated from an older source tree and its counts and declarations may not match the current package. The current package is `12.4.4`; use the connected server's `tools/list` response as the installed build's API contract.
+
+The historical implementation selected one registration group. The default `TZERO_MCP_TOOL_MODE` was `canonical`; setting it to `all`, `legacy`, or `47` selected the alternate group. Treat all signatures and names on this page as a navigation aid, not a current guarantee.
 
 Tool descriptions and docstrings are source declarations, not proof that every claimed guarantee has been independently tested. The entries below list implementation signatures and handler docstrings.
 
@@ -18,7 +20,7 @@ Tool descriptions and docstrings are source declarations, not proof that every c
 
 Source: [`create_mcp_server`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/tzero/tzero_mcp.py#L252), [`main`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/tzero/tzero_mcp.py#L5458).
 
-## Canonical registration mode (14 source registrations)
+## Historical canonical registration mode (14 source registrations)
 
 Each handler signature is reconstructed from the parsed source declaration. Parameter annotations include MCP schema metadata where expressed in the Python signature.
 

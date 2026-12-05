@@ -4,7 +4,7 @@ This map describes the repository's visible top-level layout. It is an entry poi
 
 | Path | Role |
 | --- | --- |
-| `tzero/` | Main Python package, command modules, analysis helpers, Jarvis features, and Anti-REA modules. |
+| `tzero/` | Main Python package, command modules, analysis helpers, Jarvis features, and other current modules. Anti-REA modules were removed in v12.3.5. |
 | `tests/` | Python tests, including feature, integration, and end-to-end coverage. |
 | `crates/tzero_core/` | Rust core crate with parsing, context, search, and related primitives. |
 | `crates/tzero_jarvis_core/` | Rust crate for Jarvis-oriented search and graph utilities. |

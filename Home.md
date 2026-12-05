@@ -64,11 +64,13 @@ The central workflow is to inspect code structure and produce a smaller, task-re
 | Item | Repository value |
 | --- | --- |
 | Package | `tzero-mcp` |
-| Version in `pyproject.toml` and `server.json` | `12.3.4` |
+| Version in `pyproject.toml` and `server.json` | `12.4.4` |
 | Python requirement | `>=3.11` |
 | MCP transport in registry manifest | `stdio` |
 | License identifier | `AGPL-3.0-only` |
 | Main public API documentation | [tzero-docs.octri.dev](https://tzero-docs.octri.dev) |
+
+The current release is [v12.4.4](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases/tag/v12.4.4). Registry versions and the GitHub advisory record can change independently; check both before installing a specific historical package.
 
 These are source metadata values. The package installed on a machine or the hosted demo may be on a different revision.
 
@@ -84,11 +86,12 @@ These are source metadata values. The package installed on a machine or the host
 | Browse Rust declarations and docs | [[Rust-Source-Reference]] |
 | Find tests by source declaration | [[Tests-Source-Reference]] |
 | Understand extension and package boundaries | [[Extension-and-Packaging-Internals]] |
-| Review safe scope of Anti-REA features | [[Anti-REA-Safe-Overview]] |
+| Read the historical Anti-REA overview and current status | [[Anti-REA-Safe-Overview]] |
 | Connect an MCP client | [[MCP-and-OpenAPI]] |
 | Read the API routes for the hosted demo | [Octri API Reference](https://tzero-docs.octri.dev) |
 | Review privacy and network behavior | [[Privacy-and-Network-Behavior]] |
 | Check security-reporting guidance | [[Security-Reporting]] |
+| Read the latest release notes | [[Release-Notes-12.4.4]] · [all releases](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases) |
 | Explore benchmarks and their limitations | [[Local-Benchmark-Report]] · [[Evidence-Boundaries]] |
 | Work on the repository | [[Contributing-Guidelines]] · [[Developer-Walkthrough]] |
 | Find a specific source document or agent skill | [[Source-Index]] |
@@ -199,28 +202,9 @@ At a high level:
 
 This diagram is an orientation aid, not a promise that every command traverses the same modules.
 
-## MCP tools: source-verified registration groups
+## MCP tools and runtime discovery
 
-The current Python implementation registers two mutually exclusive decorator groups. The default mode is `canonical`; setting `TZERO_MCP_TOOL_MODE` to `all`, `legacy`, or `47` selects the alternate group. An AST scan of `tzero/tzero_mcp.py` finds 14 canonical registrations and 51 alternate registrations, with four names shared between those groups. A nearby source comment still says 47 for the alternate group, and the README advertises a different count. This is a source/documentation discrepancy, not a promise that every installed server exposes all names.
-
-| Canonical tool | Handler purpose at a glance |
-| --- | --- |
-| `build_project_context` | Build project context. |
-| `prune_code_snippet` | Prune a supplied code snippet. |
-| `manage_architecture_rules` | Read or manage architecture rules. |
-| `enforce_architecture_rules` | Check configured architecture boundaries. |
-| `generate_architecture_blueprint` | Generate an architecture blueprint. |
-| `analyze_code_dependencies` | Inspect dependency relationships. |
-| `analyze_change_impact` | Analyze impact for a requested change. |
-| `search_codebase` | Search the codebase. |
-| `audit_code_quality` | Run code-quality analysis. |
-| `verify_security_guard` | Run the security-guard check. |
-| `estimate_token_cost` | Estimate token-related cost. |
-| `query_memory_store` | Query stored memory. |
-| `manage_memory_store` | Manage memory entries. |
-| `orchestrate_agent_swarm` | Route a goal through the agent orchestration path. |
-
-This short list is not the complete API contract. Read [[MCP-Tool-Reference]] for all 65 source registrations, signatures, handler names, and source links. For a live client, the server's `tools/list` result is authoritative.
+The Python server supports canonical and alternate registration groups, selected by `TZERO_MCP_TOOL_MODE`. Tool names and counts can change between releases and client configurations, so a static Wiki list is not a reliable API contract. Inspect the connected server's standard MCP `tools/list` response for the tools actually available in your installation. [[MCP-Tool-Reference]] is an older source snapshot and is useful for navigation only.
 
 ## Language-analysis overview
 
@@ -244,7 +228,7 @@ The OpenAPI document in the repository describes named routes exposed by the pub
 2. Read the returned `event_id`.
 3. `GET /gradio_api/call/{api_name}/{event_id}` to read the Server-Sent Events stream.
 
-The curated spec lists:
+The tracked OpenAPI document (version `12.3.3`) lists these operations in an older hosted-API snapshot:
 
 - `process_code_compression`
 - `run_hallucination_guard_controller`
@@ -255,7 +239,7 @@ The curated spec lists:
 - `generate_mcp_config_controller`
 - `_run_anti_rea_audit_controller`
 
-The hosted Space can change independently of the repository. Check the live API reference and version note before integrating it. Never send secrets or confidential source code to a public demo.
+The `_run_anti_rea_audit_controller` entry is a legacy hosted-API reference; Anti-REA was removed from the standard package in v12.3.5. The public Space can change independently of the repository, so check the live API reference and version note before integrating it. Never send secrets or confidential source code to a public demo.
 
 ## Privacy and security in plain language
 
@@ -269,6 +253,10 @@ The hosted Space can change independently of the repository. Check the live API 
 | Repair and setup commands | Some commands may modify files, configuration, PATH, or system state. Read command help and review effects before execution. |
 
 The repository contains secret-scanning and other security-related features, but no project page, test result, or tool can guarantee that software is "100% secure." Choose a workflow that matches your threat model and review [[Privacy-and-Network-Behavior]].
+
+### Historical npm advisory
+
+GitHub's [GHSA-pm3r-rxg9-cj5j](https://github.com/advisories/GHSA-pm3r-rxg9-cj5j) identifies `tzero-mcp@12.3.0` and currently lists no patched version. Review of the tagged source found an automatic Pollinations cloud fallback when local Ollama was unavailable; subsequent releases removed that fallback. The registry currently lists `12.4.4`, but that does not change GitHub's advisory record. See [[Privacy-and-Network-Behavior]] and [[Security-Review]] for evidence and limitations.
 
 ## Benchmarks: read the conditions
 
@@ -300,55 +288,7 @@ For contribution requirements, use [[Contributing-Guidelines]]. For the current 
 
 ## Wiki navigation
 
-### User and integration guides
-
-- [[Start-Here]]
-- [[Project-Overview]]
-- [[Turkish-Guide]] · [[Japanese-Guide]] · [[Chinese-Guide]]
-- [[VSCode-Extension-Guide]]
-- [[NPM-Installer-Guide]]
-- [[Hugging-Face-Deployment]]
-- [[MCP-and-OpenAPI]]
-
-### Architecture and engineering
-
-- [[Codebase-Internals]]
-- [[Python-Core-Symbol-Reference]]
-- [[Python-Core-Engine-Reference]]
-- [[Python-Core-Analysis-Reference]]
-- [[Python-Core-Workflow-Reference]]
-- [[Python-Fixer-Symbol-Reference]]
-- [[Python-Jarvis-Symbol-Reference]]
-- [[Rust-Source-Reference]]
-- [[MCP-Tool-Reference]]
-- [[Tests-Source-Reference]]
-- [[Extension-and-Packaging-Internals]]
-- [[Architecture]]
-- [[Repository-Map]]
-- [[Developer-Walkthrough]]
-- [[Workspace-Orchestration]]
-- [[GitHub-Actions-and-Precommit]]
-- [[Contributing-Guidelines]]
-- [[AI-Agent-Inspection]]
-
-### Security and evidence
-
-- [[Anti-REA-Safe-Overview]]
-- [[Privacy-and-Network-Behavior]]
-- [[Security-Review]]
-- [[Security-Reporting]]
-- [[Guarded-Self-Healing]]
-- [[Hallucination-Guard-Report]]
-- [[Local-Benchmark-Report]]
-- [[Evidence-Boundaries]]
-
-### History and reference library
-
-- [[Changelog]]
-- [[Roadmap]]
-- [[Whitepaper]]
-- [[AI-and-TZero-Manifesto]]
-- [[Source-Index]]
+Use [[Source-Index]] for the complete page inventory. The sidebar groups the most-used pages; version-specific releases are indexed in [[Source-Index]] and the [GitHub Releases](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases) page.
 
 ## Frequently asked questions
 

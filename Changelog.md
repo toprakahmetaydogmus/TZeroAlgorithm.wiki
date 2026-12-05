@@ -1,6 +1,7 @@
 > **Repository source:** [`docs/CHANGELOG.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/CHANGELOG.md)  
 > Snapshot of the source document; follow the repository link for the current version.
 > **Historical record:** Entries preserve project release claims at the time they were written. They are not independent verification, current feature availability, or security guarantees; check the linked release, source, and [[Evidence-Boundaries]].
+> **Recent releases:** This source changelog ends at 12.2.1. Later release notes are maintained separately; the latest indexed release is [[Release-Notes-12.4.4]]. See the [complete GitHub release list](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/releases) for anything newer.
 
 ---
 

@@ -31,7 +31,7 @@ Before opening an issue or reaching out, check these resources:
 
 3. **Quickstart Documentation:**
    - Run `tzero --info` or `tzero --help` in your terminal.
-   - Read the [README.md](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/github/README.md) and [ARCHITECTURE.md](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/github/ARCHITECTURE.md).
+   - Read the [repository README](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/README.md) and [architecture guide](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/docs/ARCHITECTURE.md).
    - Test AST compression interactively at our [Live Web Benchmark](https://tzero-indol.vercel.app).
 
 ---

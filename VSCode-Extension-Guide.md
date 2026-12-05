@@ -1,6 +1,6 @@
 > **Repository source:** [`extensions/vscode/README.md`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/extensions/vscode/README.md)  
 > Snapshot of the source document; follow the repository link for the current version.
-> **Implementation check:** The command names below are taken from the checked-in [`package.json`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/extensions/vscode/package.json) and registered extension source. Declaring a command does not guarantee that its backend dependency is installed or that every feature works in every environment.
+> **Version note:** The embedded README is a `12.3.4`-era snapshot. Anti-REA commands shown in that copy were removed in `12.3.5`; use the current [`package.json`](https://github.com/toprakahmetaydogmus/TZeroAlgorithm/blob/main/extensions/vscode/package.json) for the active command list.
 
 ---
 
@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="https://marketplace.visualstudio.com/items?itemName=siber-akademi.tzero-vscode"><img src="https://img.shields.io/badge/Version-12.3.4-0284c7?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Version 12.3.4" /></a>
+  <a href="https://marketplace.visualstudio.com/items?itemName=siber-akademi.tzero-vscode"><img src="https://img.shields.io/visual-studio-marketplace/v/siber-akademi.tzero-vscode?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code Marketplace version" /></a>
   <a href="https://open-vsx.org/extension/siber-akademi/tzero-vscode"><img src="https://img.shields.io/open-vsx/dt/siber-akademi/tzero-vscode?style=for-the-badge&logo=openvsx&color=purple&label=Downloads" alt="Open VSX Downloads" /></a>
   <a href="https://github.com/toprakahmetaydogmus/TZeroAlgorithm"><img src="https://img.shields.io/github/stars/toprakahmetaydogmus/TZeroAlgorithm?style=for-the-badge&logo=github&color=f59e0b&logoColor=white" alt="GitHub Stars" /></a>
   <a href="https://www.npmjs.com/package/tzero-mcp"><img src="https://img.shields.io/npm/v/tzero-mcp?color=cb3837&logo=npm&style=for-the-badge&logoColor=white" alt="NPM Version" /></a>
@@ -96,8 +96,6 @@ These are the Command Palette titles declared in `extensions/vscode/package.json
 - `T-Zero: Cross-Repo Federation Impact (--federation impact)`
 - `T-Zero: Copy Immutable AST Grounding Contract (--grounding-contract)`
 - `T-Zero: Pack Repository Context to Token Budget (--pack)`
-- `T-Zero: Apply Anti-REA 180-Tier Armor (--armor)`
-- `T-Zero: Audit AI Decompilation Resistance (--audit-rea)`
 - `T-Zero: ⭐ Star on GitHub (45/100 Goal)`
 
 ---
